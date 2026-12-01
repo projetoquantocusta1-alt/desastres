@@ -1,0 +1,9 @@
+# Dados brutos e processados são reproduzidos pelos scripts (não versionar arquivos grandes)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

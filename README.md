@@ -1,0 +1,114 @@
+# Desastres hidrológicos no Norte e Nordeste: mapeamento histórico e previsão
+
+Projeto para entender, com dados históricos, onde e quando ocorrem cheias, inundações,
+enxurradas, secas e estiagens nos 16 estados do Norte e do Nordeste, e depois construir
+um sistema de previsão do nível dos rios nas cidades mais afetadas.
+
+**Escopo:** AC, AM, AP, PA, RO, RR, TO (Norte) · AL, BA, CE, MA, PB, PE, PI, RN, SE (Nordeste)
+
+## Status das etapas
+
+| Etapa | Descrição | Status |
+|---|---|---|
+| 1 | Estrutura do projeto e downloads por script | ✅ concluída |
+| 2 | Inventário de eventos: ranking, sazonalidade e mapa | ✅ concluída |
+| 3 | Rede hidrográfica (BHO) dos ~20 municípios mais afetados | ⏳ |
+| 4 | Estações da ANA por bacia (período de dados, % de falhas) | ⏳ |
+| 5 | Análise exploratória em bacias piloto (defasagem rio acima → cidade) | ⏳ |
+| 6 | Modelo baseline (regressão / gradient boosting) | ⏳ |
+| 7 | Validação temporal e taxa de acerto dos alertas | ⏳ |
+
+## Como reproduzir
+
+Requer Python 3.11+.
+
+```bash
+pip install -r requirements.txt
+python -m src.download          # baixa o Atlas (~86 MB) e as malhas do IBGE (~5 MB)
+python -m src.eventos           # limpa e classifica os eventos -> data/processed/
+python -m src.analise_eventos   # tabelas, figuras e mapa -> outputs/
+```
+
+`data/raw` e `data/processed` não são versionados: os scripts recriam tudo. Cada download
+fica registrado em `data/raw/downloads_log.csv`, com URL, data e hora (UTC), tamanho e hash SHA-256.
+
+## Estrutura
+
+```
+data/raw/         dados brutos, como baixados (não versionado)
+data/processed/   dados limpos (não versionado)
+notebooks/        explorações
+src/              código: config.py, download.py, eventos.py, analise_eventos.py
+outputs/          tabelas (csv), figuras (png) e mapas interativos (html)
+```
+
+## Fontes de dados
+
+| Fonte | Uso | Acesso (testado em 01/12/2026) |
+|---|---|---|
+| [Atlas Digital de Desastres no Brasil](https://atlasdigital.mdr.gov.br/paginas/downloads.xhtml) (MIDR), base 1991–2025 v1.1, publicada em 06/08/2026 | eventos por município (etapa 2) | ✅ CSV direto, sem cadastro |
+| S2iD (MIDR) | decretos de emergência e calamidade | ❌ o servidor recusa o acesso a partir do ambiente de nuvem usado (HTTP 403). Não faz falta: o Atlas é montado a partir dos registros do S2iD e traz o protocolo S2iD de cada um |
+| [IBGE – API de malhas v3](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3) e de localidades | limites e nomes dos municípios | ✅ |
+| ANA – HidroWeb (serviço `telemetriaws1.ana.gov.br/ServiceANA.asmx`) | séries diárias de cota, vazão e chuva, inventário de estações (etapas 4 e 5) | ✅ testado sem cadastro. A API nova (HidroWebService) exige cadastro |
+| ANA – Base Hidrográfica Ottocodificada (BHO) | rede de rios e bacias (etapa 3) | ✅ catálogo acessível. O tamanho será avaliado antes de baixar |
+| CHIRPS (UCSB) | chuva em grade para preencher lacunas | ✅ servidor acessível |
+| NOAA CPC – índice ONI | anos de El Niño e La Niña | ✅ |
+| INMET – BDMEP | estações meteorológicas | ⚠️ sem resposta (a conexão expira). Alternativa: pluviômetros da ANA (rede mais densa) e CHIRPS |
+| ERA5 (Copernicus) | reanálise climática | exige chave gratuita. Só será usado se necessário |
+
+## Etapa 2: inventário de eventos
+
+### Como os eventos são classificados
+
+O Atlas usa a **COBRADE** (Classificação e Codificação Brasileira de Desastres). Não existe
+um código "cheia": o que a população chama de cheia do rio é registrado como **Inundação**.
+
+| COBRADE | Tipo | O que é | Relevância para a previsão por rio |
+|---|---|---|---|
+| 12100 | Inundação | o rio transborda **gradualmente**, ao longo de dias ou semanas | **alta**: é o alvo principal |
+| 12200 | Enxurrada | subida **brusca**, poucas horas após chuva forte | baixa (pouco tempo de antecedência) |
+| 12300 | Alagamento | água acumulada nas ruas por falha de drenagem | baixa (não depende do rio) |
+| 13214 | Chuvas intensas | o decreto cita a chuva sem dizer o tipo de inundação | média: no N/NE costuma ser cheia na prática |
+| 14110 | Estiagem | falta de chuva temporária | (seca) |
+| 14120 | Seca | estiagem prolongada e grave | (seca) |
+
+Esses quatro primeiros tipos formam o grupo "Excesso de água", e os dois últimos, o grupo "Falta de água".
+
+### Números gerais (1991–2025, N/NE)
+
+- 29.655 registros em 2.205 municípios: **7.608 de excesso de água** e **22.047 de seca ou estiagem**.
+- Foram removidas 4 duplicatas exatas (mesmo município, tipo e data).
+
+### Resultados
+
+| Arquivo | Conteúdo |
+|---|---|
+| `outputs/tabelas/ranking_inundacao.csv` | ranking dos municípios por registros de inundação |
+| `outputs/tabelas/ranking_excesso_agua.csv` | ranking dos municípios pelos 4 tipos de excesso de água |
+| `outputs/tabelas/ranking_seca_estiagem.csv` | ranking dos municípios por seca e estiagem |
+| `outputs/tabelas/calendario_uf_tipo_mes.csv` | contagem de registros por UF × tipo × mês |
+| `outputs/tabelas/resumo_uf.csv`, `eventos_por_ano.csv` | totais por UF e por ano |
+| `outputs/figuras/ranking_*.png` | os 25 municípios com mais registros |
+| `outputs/figuras/sazonalidade_regiao_tipo.png` | mês de início dos eventos (% por tipo) |
+| `outputs/figuras/calendario_*.png` | mapa de calor ano × mês |
+| `outputs/figuras/mapa_municipios_anos_com_registro.png` | mapa coroplético estático |
+| `outputs/mapas/mapa_eventos_municipios.html` | mapa interativo com camadas e dados ao passar o mouse (abrir no navegador) |
+
+Os rankings têm duas medidas: **total de registros** e **anos distintos com registro**.
+A segunda é mais robusta, porque uma mesma seca longa pode gerar vários decretos (renovações).
+
+### Limitações dos dados de eventos
+
+1. **Subnotificação, sobretudo antes de ~2003.** Os registros de excesso de água sobem de
+   cerca de 67 por ano (1991–2002) para cerca de 313 por ano (2013–2025). Parte desse aumento é
+   mudança na forma de registrar (o S2iD começou em 2012), não aumento real dos desastres.
+   Comparações de tendência ao longo do tempo devem ser feitas com cuidado.
+2. **Registro depende do município.** Só aparece no Atlas o evento que gerou registro ou decreto.
+   Capitais com mais estrutura às vezes registram menos: **Teresina tem só 3 registros de
+   inundação (2007–2009)**, embora o Parnaíba cause cheias na cidade com frequência.
+3. **A data é a informada pelo município** (início do desastre). Ela pode diferir alguns dias
+   do pico do rio, e há casos de registro feito meses depois.
+4. **Os tipos são preenchidos manualmente** (por exemplo, a mesma cheia pode estar registrada como
+   "Inundação" num município e como "Chuvas intensas" no vizinho).
+5. **Os valores de danos** (desabrigados, prejuízos) são autodeclarados e incompletos.
+   O Atlas mantém um log de correções (`2026.08-logs-correcoes.xlsx`).
