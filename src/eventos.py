@@ -16,6 +16,12 @@ Como classificamos (código COBRADE = Classificação e Codificação Brasileira
                             cheia na prática; por isso entra no grupo "excesso de água".
     14110  Estiagem      -> falta de chuva temporária
     14120  Seca          -> estiagem prolongada, com impacto mais grave
+    14131  Incêndio florestal em parques, APAs e APPs (áreas protegidas)
+    14132  Incêndio florestal em áreas não protegidas (inclui queimadas que fogem
+           do controle e afetam a população, ex.: fumaça, perda de lavouras)
+
+Atenção: o Atlas só tem incêndios que geraram registro/decreto municipal. Para medir
+a ocorrência real de fogo, a fonte certa é o BDQueimadas do INPE (focos por satélite).
 
 Não existe código "cheia" no COBRADE: o que a população chama de cheia é registrado
 como Inundação (12100). Para o projeto de previsão por rio, a categoria mais relevante
@@ -32,6 +38,8 @@ CLASSES = {
     "13214": ("Chuvas intensas", "Excesso de água"),
     "14110": ("Estiagem", "Falta de água"),
     "14120": ("Seca", "Falta de água"),
+    "14131": ("Incêndio em área protegida", "Fogo"),
+    "14132": ("Incêndio em outras áreas", "Fogo"),
 }
 
 COLUNAS_NUM = {

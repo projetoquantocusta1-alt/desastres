@@ -71,12 +71,14 @@ um código "cheia": o que a população chama de cheia do rio é registrado como
 | 13214 | Chuvas intensas | o decreto cita a chuva sem dizer o tipo de inundação | média: no N/NE costuma ser cheia na prática |
 | 14110 | Estiagem | falta de chuva temporária | (seca) |
 | 14120 | Seca | estiagem prolongada e grave | (seca) |
+| 14131 | Incêndio em área protegida | incêndio florestal em parques, APAs e APPs | (fogo) |
+| 14132 | Incêndio em outras áreas | incêndio florestal fora de áreas protegidas, com impacto na qualidade do ar | (fogo) |
 
-Esses quatro primeiros tipos formam o grupo "Excesso de água", e os dois últimos, o grupo "Falta de água".
+Os quatro primeiros tipos formam o grupo "Excesso de água", os dois seguintes, o grupo "Falta de água", e os incêndios, o grupo "Fogo".
 
 ### Números gerais (1991–2025, N/NE)
 
-- 29.655 registros em 2.205 municípios: **7.608 de excesso de água** e **22.047 de seca ou estiagem**.
+- 30.715 registros: **7.608 de excesso de água**, **22.047 de seca ou estiagem** e **1.060 de incêndio florestal**.
 - Foram removidas 4 duplicatas exatas (mesmo município, tipo e data).
 
 ### Resultados
@@ -86,6 +88,7 @@ Esses quatro primeiros tipos formam o grupo "Excesso de água", e os dois últim
 | `outputs/tabelas/ranking_inundacao.csv` | ranking dos municípios por registros de inundação |
 | `outputs/tabelas/ranking_excesso_agua.csv` | ranking dos municípios pelos 4 tipos de excesso de água |
 | `outputs/tabelas/ranking_seca_estiagem.csv` | ranking dos municípios por seca e estiagem |
+| `outputs/tabelas/ranking_incendio.csv` | ranking dos municípios por incêndio florestal |
 | `outputs/tabelas/calendario_uf_tipo_mes.csv` | contagem de registros por UF × tipo × mês |
 | `outputs/tabelas/resumo_uf.csv`, `eventos_por_ano.csv` | totais por UF e por ano |
 | `outputs/figuras/ranking_*.png` | os 25 municípios com mais registros |
@@ -110,5 +113,11 @@ A segunda é mais robusta, porque uma mesma seca longa pode gerar vários decret
    do pico do rio, e há casos de registro feito meses depois.
 4. **Os tipos são preenchidos manualmente** (por exemplo, a mesma cheia pode estar registrada como
    "Inundação" num município e como "Chuvas intensas" no vizinho).
-5. **Os valores de danos** (desabrigados, prejuízos) são autodeclarados e incompletos.
+5. **Incêndios estão muito sub-registrados no Atlas.** Quase todos os registros são de 2019
+   em diante, e poucos municípios concentram muitos registros (Uruburetama (CE) tem 53 em 4 anos,
+   provavelmente um registro por foco ou por localidade). Grandes temporadas de fogo, como a da
+   Amazônia em 2024, aparecem em poucos municípios. Para medir a ocorrência real de fogo, a fonte
+   adequada é o **BDQueimadas do INPE** (focos de calor por satélite, desde 1998), que ainda não foi
+   integrado.
+6. **Os valores de danos** (desabrigados, prejuízos) são autodeclarados e incompletos.
    O Atlas mantém um log de correções (`2026.08-logs-correcoes.xlsx`).

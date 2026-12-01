@@ -15,14 +15,17 @@ from matplotlib.colors import LinearSegmentedColormap, ListedColormap
 from src import config
 from src.eventos import SAIDA as EVENTOS
 
-# Paleta (rampas sequenciais de um só tom; azul = excesso de água, laranja = falta)
+# Paleta (rampas sequenciais de um só tom; azul = excesso de água, laranja = falta, violeta = fogo)
 AZUL = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
+VIOLETA = ["#e3dcfb", "#c7b9f6", "#a996f0", "#8a73e9", "#6a4ce2", "#5236bf", "#3b2690"]
 LARANJA = ["#fde0cc", "#fbc29e", "#f8a26f", "#f47230", "#d95a1a", "#b04612", "#83340d"]
 SERIES = {"Inundação": "#257de0", "Enxurrada": "#00b894", "Chuvas intensas": "#6a4ce2",
-          "Alagamento": "#f2a600", "Estiagem": "#f47230", "Seca": "#ec4647"}
+          "Alagamento": "#f2a600", "Estiagem": "#f47230", "Seca": "#ec4647",
+          "Incêndio em área protegida": "#6a4ce2", "Incêndio em outras áreas": "#ee7fac"}
 TEXTO, TEXTO2, GRADE = "#191919", "#666666", "#e5e5e5"
 TIPOS_AGUA = ["Inundação", "Enxurrada", "Chuvas intensas", "Alagamento"]
 TIPOS_SECA = ["Estiagem", "Seca"]
+TIPOS_FOGO = ["Incêndio em área protegida", "Incêndio em outras áreas"]
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 plt.rcParams.update({
@@ -68,16 +71,17 @@ def tabelas(ev: pd.DataFrame) -> dict[str, pd.DataFrame]:
     t["ranking_excesso_agua"] = ranking(ev, TIPOS_AGUA)
     t["ranking_inundacao"] = ranking(ev, ["Inundação"])
     t["ranking_seca_estiagem"] = ranking(ev, TIPOS_SECA)
+    t["ranking_incendio"] = ranking(ev, TIPOS_FOGO)
     t["calendario_uf_tipo_mes"] = (ev.pivot_table(index=["uf", "tipo"], columns="mes", values="protocolo",
                                                   aggfunc="count", fill_value=0)
                                    .reindex(columns=range(1, 13), fill_value=0)
                                    .rename(columns=dict(enumerate(MESES, 1))).reset_index())
     t["resumo_uf"] = (ev.pivot_table(index="uf", columns="tipo", values="protocolo",
                                      aggfunc="count", fill_value=0)
-                      .reindex(columns=TIPOS_AGUA + TIPOS_SECA, fill_value=0).reset_index())
+                      .reindex(columns=TIPOS_AGUA + TIPOS_SECA + TIPOS_FOGO, fill_value=0).reset_index())
     t["eventos_por_ano"] = (ev.pivot_table(index="ano", columns="tipo", values="protocolo",
                                            aggfunc="count", fill_value=0)
-                            .reindex(columns=TIPOS_AGUA + TIPOS_SECA, fill_value=0).reset_index())
+                            .reindex(columns=TIPOS_AGUA + TIPOS_SECA + TIPOS_FOGO, fill_value=0).reset_index())
     for nome, df in t.items():
         df.to_csv(config.TABELAS / f"{nome}.csv", index=False)
         print(f"  tabela: outputs/tabelas/{nome}.csv ({len(df)} linhas)")
@@ -114,9 +118,9 @@ def fig_ranking(r: pd.DataFrame, tipos, titulo, nome, n=25):
 
 def fig_sazonalidade(ev: pd.DataFrame):
     """Para cada região e tipo: % dos eventos daquele tipo que começaram em cada mês."""
-    tipos = TIPOS_AGUA + TIPOS_SECA
+    tipos = TIPOS_AGUA + TIPOS_SECA + TIPOS_FOGO
     cmap = LinearSegmentedColormap.from_list("azul", ["#f7fbff"] + AZUL)
-    fig, axes = plt.subplots(1, 2, figsize=(13, 3.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(14, 4.6), sharey=True)
     for ax, reg in zip(axes, ["Norte", "Nordeste"]):
         sub = ev[ev["regiao"] == reg]
         m = (sub.pivot_table(index="tipo", columns="mes", values="protocolo", aggfunc="count", fill_value=0)
@@ -169,12 +173,13 @@ def fig_calendario_anos(ev: pd.DataFrame, tipos, rampa, titulo, nome):
     _salvar(fig, nome)
 
 
-def fig_mapas_estaticos(mun: gpd.GeoDataFrame, r_agua, r_seca):
+def fig_mapas_estaticos(mun: gpd.GeoDataFrame, r_agua, r_seca, r_fogo):
     mun = mun[mun["cod_ibge"] != "2605459"]  # Fernando de Noronha (ilha) distorce o enquadramento
-    fig, axes = plt.subplots(1, 2, figsize=(15, 6.2))
+    fig, axes = plt.subplots(1, 3, figsize=(21, 6.2))
     configs = [
         (axes[0], r_agua, AZUL, "Excesso de água: anos com registro\n(inundação, enxurrada, alagamento, chuvas intensas)"),
         (axes[1], r_seca, LARANJA, "Seca e estiagem: anos com registro"),
+        (axes[2], r_fogo, VIOLETA, "Incêndio florestal: anos com registro"),
     ]
     for ax, r, rampa, tit in configs:
         g = mun.merge(r[["cod_ibge", "anos_com_registro"]], on="cod_ibge", how="left")
@@ -211,13 +216,14 @@ def carregar_malha() -> gpd.GeoDataFrame:
     return mun[["cod_ibge", "municipio", "uf", "geometry"]]
 
 
-def mapa_interativo(mun: gpd.GeoDataFrame, r_inund, r_agua, r_seca):
+def mapa_interativo(mun: gpd.GeoDataFrame, r_inund, r_agua, r_seca, r_fogo):
     base = mun.copy()
     base["geometry"] = base.geometry.simplify(0.005, preserve_topology=True)
     camadas = [
         ("Inundação (cheia de rio)", r_inund, AZUL, True),
         ("Excesso de água (todos os tipos)", r_agua, AZUL, False),
         ("Seca e estiagem", r_seca, LARANJA, False),
+        ("Incêndio florestal", r_fogo, VIOLETA, False),
     ]
     m = folium.Map(location=[-7, -52], zoom_start=4, tiles="cartodbpositron", control_scale=True)
     limites = [0, 1, 2, 4, 7, 11, 16, 50]
@@ -250,13 +256,14 @@ def mapa_interativo(mun: gpd.GeoDataFrame, r_inund, r_agua, r_seca):
                 border-radius:6px;font:12px sans-serif;color:#191919;box-shadow:0 1px 4px rgba(0,0,0,.25)">
       <b>Anos com registro (1991–2025)</b><br>
       {itens}
-      <div style="color:#666;margin-top:4px">azul = excesso de água · laranja = seca<br>Fonte: Atlas Digital de Desastres (MIDR)</div>
+      <div style="color:#666;margin-top:4px">azul = excesso de água · laranja = seca · violeta = incêndio<br>Fonte: Atlas Digital de Desastres (MIDR)</div>
     </div>"""
     rot = ["0", "1", "2–3", "4–6", "7–10", "11–15", "16+"]
     itens = "".join(
         f'<span style="display:inline-block;width:12px;height:12px;background:{a};margin-right:2px"></span>'
-        f'<span style="display:inline-block;width:12px;height:12px;background:{b};margin-right:6px"></span>{t}<br>'
-        for a, b, t in zip(["#f4f4f4"] + AZUL[:6], ["#f4f4f4"] + LARANJA[:6], rot))
+        f'<span style="display:inline-block;width:12px;height:12px;background:{b};margin-right:2px"></span>'
+        f'<span style="display:inline-block;width:12px;height:12px;background:{c};margin-right:6px"></span>{t}<br>'
+        for a, b, c, t in zip(["#f4f4f4"] + AZUL[:6], ["#f4f4f4"] + LARANJA[:6], ["#f4f4f4"] + VIOLETA[:6], rot))
     m.get_root().html.add_child(folium.Element(legenda.format(itens=itens)))
     config.MAPAS.mkdir(parents=True, exist_ok=True)
     m.save(config.MAPAS / "mapa_eventos_municipios.html")
@@ -272,14 +279,18 @@ def main():
                 "Municípios do N/NE com mais registros de INUNDAÇÃO (cheia de rio)", "ranking_inundacao.png")
     fig_ranking(t["ranking_seca_estiagem"], TIPOS_SECA,
                 "Municípios do N/NE mais atingidos por seca e estiagem", "ranking_seca_estiagem.png")
+    fig_ranking(t["ranking_incendio"], TIPOS_FOGO,
+                "Municípios do N/NE com mais registros de INCÊNDIO FLORESTAL", "ranking_incendio.png")
     fig_sazonalidade(ev)
     fig_calendario_anos(ev, TIPOS_AGUA, AZUL, "Excesso de água: municípios com registro, por mês e ano",
                         "calendario_excesso_agua.png")
     fig_calendario_anos(ev, TIPOS_SECA, LARANJA, "Seca e estiagem: municípios com registro, por mês e ano",
                         "calendario_seca_estiagem.png")
+    fig_calendario_anos(ev, TIPOS_FOGO, VIOLETA, "Incêndio florestal: municípios com registro, por mês e ano",
+                        "calendario_incendio.png")
     mun = carregar_malha()
-    fig_mapas_estaticos(mun, t["ranking_excesso_agua"], t["ranking_seca_estiagem"])
-    mapa_interativo(mun, t["ranking_inundacao"], t["ranking_excesso_agua"], t["ranking_seca_estiagem"])
+    fig_mapas_estaticos(mun, t["ranking_excesso_agua"], t["ranking_seca_estiagem"], t["ranking_incendio"])
+    mapa_interativo(mun, t["ranking_inundacao"], t["ranking_excesso_agua"], t["ranking_seca_estiagem"], t["ranking_incendio"])
 
 
 if __name__ == "__main__":
