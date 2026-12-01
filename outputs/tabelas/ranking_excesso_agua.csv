@@ -54,6 +54,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1300508,Barreirinha,AM,11,1,1,2,15,12,1993,2025,37658,0
 1300607,Benjamin Constant,AM,11,3,0,1,15,12,1993,2025,25908,9
 2917607,Jaguaquara,BA,1,11,3,0,15,12,1995,2025,5493,0
+1502954,Eldorado do Carajás,PA,11,0,4,0,15,11,1996,2025,9048,0
 2601409,Barreiros,PE,2,6,3,4,15,11,1997,2025,61247,2
 2611408,Primavera,PE,0,8,5,2,15,11,2000,2025,5494,0
 1504976,Nova Ipixuna,PA,8,2,4,1,15,10,2006,2024,9515,0
@@ -69,7 +70,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1301407,Eirunepé,AM,13,0,0,1,14,11,1993,2025,9563,0
 1508050,Trairão,PA,0,9,4,1,14,11,2005,2025,5147,4
 2913606,Ilhéus,BA,0,4,9,1,14,11,1995,2024,14437,5
-1502954,Eldorado do Carajás,PA,11,0,3,0,14,10,1996,2025,8562,0
 1507458,São Geraldo do Araguaia,PA,2,7,5,0,14,10,1997,2024,7812,0
 2403251,Parnamirim,RN,2,3,7,2,14,10,1994,2025,2208,0
 1508407,Xinguara,PA,2,4,7,1,14,9,2005,2025,2500,0
@@ -123,6 +123,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2613404,São José da Coroa Grande,PE,1,4,5,1,11,8,2000,2025,9509,0
 2614204,Sirinhaém,PE,3,4,1,3,11,8,2000,2022,5968,0
 2708303,São José da Laje,AL,0,9,2,0,11,8,2000,2023,13067,1
+1505551,Pau D'Arco,PA,0,4,2,5,11,7,2009,2025,374,0
 1300904,Canutama,AM,9,1,0,0,10,10,1993,2022,28330,0
 1301803,Ipixuna,AM,10,0,0,0,10,10,2009,2025,12857,0
 1303908,São Paulo de Olivença,AM,10,0,0,0,10,10,1994,2025,7699,6
@@ -235,7 +236,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2915403,Itaju do Colônia,BA,1,3,4,0,8,6,1997,2024,1844,0
 2916807,Itarantim,BA,1,3,3,1,8,6,1997,2025,922,0
 2923001,Nova Viçosa,BA,0,5,2,1,8,6,2009,2022,27313,0
-1505551,Pau DArco,PA,0,4,0,4,8,5,2009,2021,144,0
 2414704,Várzea,RN,6,0,1,1,8,5,2000,2022,1869,0
 2610202,Panelas,PE,0,5,2,1,8,5,2000,2022,34,0
 2802106,Estância,SE,0,1,6,1,8,5,2009,2024,295,1
@@ -284,6 +284,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2602100,Bom Conselho,PE,1,3,3,0,7,6,2004,2024,1107,1
 2605202,Escada,PE,0,5,2,0,7,6,2000,2022,12779,0
 2613701,São Lourenço da Mata,PE,0,5,2,0,7,6,1996,2022,1861,0
+2613800,São Vicente Férrer,PE,0,4,3,0,7,6,2000,2023,2506,0
 2616308,Vicência,PE,0,3,4,0,7,6,2005,2025,1636,0
 2702108,Colônia Leopoldina,AL,1,3,3,0,7,6,2000,2023,2953,0
 2706505,Passo de Camaragibe,AL,1,3,3,0,7,6,1997,2025,4185,0
@@ -291,6 +292,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2806701,São Cristóvão,SE,1,4,1,1,7,6,1991,2024,643,0
 2909406,Cotegipe,BA,0,3,3,1,7,6,1997,2024,564,0
 2912103,Ibicaraí,BA,0,3,4,0,7,6,1997,2022,9724,0
+2917334,Iuiu,BA,1,5,1,0,7,6,1992,2022,852,0
 2919702,Macarani,BA,0,4,2,1,7,6,1992,2022,650,2
 2927705,Santa Cruz Cabrália,BA,1,1,4,1,7,6,1998,2025,6977,0
 1200302,Feijó,AC,6,1,0,0,7,5,1995,2025,1428,0
@@ -357,6 +359,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2304103,Crateús,CE,4,0,1,1,6,5,2004,2025,6460,2
 2304400,Fortaleza,CE,3,3,0,0,6,5,2001,2023,70312,11
 2311405,Quixeramobim,CE,4,0,1,1,6,5,2004,2023,3625,1
+2405306,Januário Cicco,RN,4,0,2,0,6,5,2000,2023,88,0
 2412906,São Tomé,RN,1,3,2,0,6,5,2004,2024,16,0
 2413508,Serrinha,RN,5,0,1,0,6,5,2000,2024,440,0
 2601052,Araçoiaba,PE,0,3,1,2,6,5,2000,2022,582,0
@@ -366,7 +369,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2705101,Matriz de Camaragibe,AL,0,3,3,0,6,5,1997,2023,13837,1
 2708105,Santana do Mundaú,AL,0,3,3,0,6,5,1992,2023,7450,2
 2916500,Itapicuru,BA,0,2,3,1,6,5,2004,2025,2366,1
-2917334,Iuiu,BA,1,5,0,0,6,5,1992,2018,852,0
+2922250,Muquém do São Francisco,BA,2,1,3,0,6,5,1992,2024,3760,0
 2925758,Presidente Tancredo Neves,BA,1,1,4,0,6,5,1997,2021,544,0
 2928109,Santa Maria da Vitória,BA,4,0,2,0,6,5,1992,2025,2165,0
 1507151,São Domingos do Araguaia,PA,2,1,3,0,6,4,2006,2025,2333,0
@@ -382,6 +385,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1303536,Presidente Figueiredo,AM,4,0,0,2,6,3,2009,2022,165,0
 1506138,Redenção,PA,0,3,3,0,6,3,2018,2022,566,0
 1507201,São Domingos do Capim,PA,4,0,1,1,6,3,2019,2025,8097,2
+1100015,Alta Floresta D'Oeste,RO,0,3,2,0,5,5,2007,2023,835,0
 1100080,Costa Marques,RO,4,1,0,0,5,5,2006,2022,201,0
 1400027,Amajari,RR,2,1,2,0,5,5,2006,2022,1944,0
 1400407,Normandia,RR,3,0,2,0,5,5,2006,2022,359,0
@@ -477,7 +481,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2311264,Quiterianópolis,CE,3,1,1,0,5,4,2004,2020,2506,0
 2313104,Tabuleiro do Norte,CE,4,0,1,0,5,4,2004,2023,3917,0
 2313302,Tauá,CE,4,0,1,0,5,4,2004,2020,840,0
-2400208,Açu,RN,3,2,0,0,5,4,2004,2019,4861,0
+2400208,Assú,RN,3,2,0,0,5,4,2004,2019,4861,0
 2400703,Alto do Rodrigues,RN,3,2,0,0,5,4,2004,2011,3526,0
 2405603,Jardim de Piranhas,RN,1,1,2,1,5,4,2008,2022,1537,0
 2602001,Bodocó,PE,1,4,0,0,5,4,2004,2018,1811,0
@@ -501,7 +505,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2915304,Itagimirim,BA,0,3,1,1,5,4,1997,2021,2868,0
 2918704,Lafaiete Coutinho,BA,1,1,3,0,5,4,1997,2022,100,0
 2922003,Mucuri,BA,1,0,3,1,5,4,2001,2021,52,0
-2922250,Muquém do São Francisco,BA,2,1,2,0,5,4,1992,2024,3760,0
 2925006,Planalto,BA,0,2,3,0,5,4,1992,2022,190,0
 2928208,Santana,BA,0,4,1,0,5,4,1992,2025,322,0
 2929404,São Miguel das Matas,BA,0,2,3,0,5,4,1997,2024,1016,0
@@ -598,7 +601,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2610905,Pesqueira,PE,1,2,1,0,4,4,2004,2022,157,4
 2612406,Sanharó,PE,1,1,1,1,4,4,2004,2021,2529,0
 2613305,São Joaquim do Monte,PE,0,3,1,0,4,4,2004,2022,1184,0
-2613800,São Vicente Férrer,PE,0,4,0,0,4,4,2000,2011,483,0
 2613909,Serra Talhada,PE,1,3,0,0,4,4,2004,2020,864,0
 2616407,Vitória de Santo Antão,PE,0,4,0,0,4,4,2004,2011,14470,5
 2700607,Barra de São Miguel,AL,1,1,2,0,4,4,1998,2023,685,3
@@ -682,7 +684,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2311702,Reriutaba,CE,1,0,0,3,4,3,2009,2016,0,0
 2312106,Santana do Cariri,CE,1,2,1,0,4,3,2004,2019,200,0
 2402006,Caicó,RN,0,1,1,2,4,3,2008,2023,204,0
-2405306,Januário Cicco,RN,4,0,0,0,4,3,2000,2009,62,0
 2405801,João Câmara,RN,3,0,0,1,4,3,2000,2020,1799,0
 2408953,Rio do Fogo,RN,3,0,1,0,4,3,2004,2023,628,0
 2412302,São José do Campestre,RN,2,2,0,0,4,3,2000,2008,896,0
@@ -707,11 +708,11 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1507102,São Caetano de Odivelas,PA,0,0,0,4,4,2,2019,2022,5,0
 2414209,Tibau do Sul,RN,1,0,1,2,4,2,2009,2022,3,0
 2920502,Maracás,BA,0,1,2,1,4,2,1992,2022,36,0
-1100015,Alta Floresta DOeste,RO,0,3,0,0,3,3,2007,2010,598,0
 1100023,Ariquemes,RO,2,0,0,1,3,3,2019,2024,167,0
+1100148,Nova Brasilândia D'Oeste,RO,2,1,0,0,3,3,2005,2023,0,0
 1100700,Campo Novo de Rondônia,RO,1,0,2,0,3,3,2015,2023,89,0
 1200179,Capixaba,AC,3,0,0,0,3,3,2015,2024,1561,0
-1400605,São Luiz,RR,1,1,1,0,3,3,2010,2021,0,0
+1400605,São Luiz do Anauá,RR,1,1,1,0,3,3,2010,2021,0,0
 1500107,Abaetetuba,PA,0,1,2,0,3,3,2009,2025,80,0
 1500131,Abel Figueiredo,PA,1,1,1,0,3,3,2008,2020,296,0
 1501105,Bagre,PA,0,0,3,0,3,3,2019,2025,6026,0
@@ -906,7 +907,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2932200,Ubaitaba,BA,1,0,2,0,3,3,1992,2022,7563,1
 1200385,Plácido de Castro,AC,3,0,0,0,3,2,2024,2025,1748,0
 1503101,Gurupá,PA,3,0,0,0,3,2,2009,2022,6155,4
-1505551,Pau D`Arco,PA,0,0,2,1,3,2,2024,2025,230,0
 1505635,Piçarra,PA,1,1,1,0,3,2,2018,2019,0,0
 1506609,Santa Maria do Pará,PA,0,0,3,0,3,2,2019,2023,2200,0
 1508001,Tomé-Açu,PA,0,0,3,0,3,2,2019,2024,2864,0
@@ -935,7 +935,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2514701,São José do Sabugi,PB,1,2,0,0,3,2,2004,2008,94,0
 2516102,Soledade,PB,1,2,0,0,3,2,2004,2008,338,0
 2603702,Canhotinho,PE,1,1,1,0,3,2,2017,2022,833,0
-2613800,São Vicente Ferrer,PE,0,0,3,0,3,2,2022,2023,2023,0
 2616100,Verdejante,PE,2,1,0,0,3,2,2004,2008,0,0
 2701902,Chã Preta,AL,0,0,3,0,3,2,2017,2022,120,0
 2704203,Limoeiro de Anadia,AL,0,1,2,0,3,2,2009,2022,1505,0
@@ -950,10 +949,8 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1504059,Mãe do Rio,PA,0,1,2,0,3,1,2025,2025,718,0
 2701605,Canapi,AL,0,2,1,0,3,1,2022,2022,0,0
 2917201,Ituaçu,BA,0,0,3,0,3,1,2022,2022,659,0
-1100015,Alta Floresta D`Oeste,RO,0,0,2,0,2,2,2022,2023,237,0
-1100098,Espigão DOeste,RO,1,1,0,0,2,2,1997,2017,0,0
-1100130,Machadinho DOeste,RO,1,1,0,0,2,2,2006,2019,116,0
-1100148,Nova Brasilândia DOeste,RO,1,1,0,0,2,2,2005,2015,0,0
+1100098,Espigão D'Oeste,RO,1,1,0,0,2,2,1997,2017,0,0
+1100130,Machadinho D'Oeste,RO,1,1,0,0,2,2,2006,2019,116,0
 1100320,São Miguel do Guaporé,RO,0,2,0,0,2,2,2011,2013,0,0
 1100452,Buritis,RO,1,1,0,0,2,2,2015,2024,3200,0
 1100924,Chupinguaia,RO,2,0,0,0,2,2,2011,2014,0,0
@@ -1123,8 +1120,8 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2313609,Ubajara,CE,2,0,0,0,2,2,2008,2009,35,0
 2313906,Uruoca,CE,2,0,0,0,2,2,2008,2009,180,0
 2400604,Almino Afonso,RN,1,0,1,0,2,2,2004,2023,114,0
-2401206,Arês,RN,1,0,1,0,2,2,2000,2022,10,0
-2401305,Augusto Severo,RN,2,0,0,0,2,2,2004,2011,0,0
+2401206,Arez,RN,1,0,1,0,2,2,2000,2022,10,0
+2401305,Campo Grande,RN,2,0,0,0,2,2,2004,2011,0,0
 2401453,Baraúna,RN,2,0,0,0,2,2,2004,2009,66,0
 2401602,Bento Fernandes,RN,1,0,1,0,2,2,2008,2022,0,0
 2401701,Bom Jesus,RN,1,1,0,0,2,2,2004,2022,48,0
@@ -1134,7 +1131,6 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2404309,Governador Dix-Sept Rosado,RN,1,1,0,0,2,2,2004,2009,507,0
 2404408,Grossos,RN,1,1,0,0,2,2,2008,2009,429,0
 2405207,Janduís,RN,1,0,1,0,2,2,2008,2023,0,0
-2405306,Boa Saúde,RN,0,0,2,0,2,2,2022,2023,26,0
 2405405,Japi,RN,0,2,0,0,2,2,2000,2008,140,0
 2405504,Jardim de Angicos,RN,0,1,1,0,2,2,2004,2024,1,0
 2405702,Jardim do Seridó,RN,1,1,0,0,2,2,2004,2008,503,0
@@ -1257,12 +1253,14 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2704401,Major Isidoro,AL,2,0,0,0,2,2,2004,2022,345,0
 2704807,Maribondo,AL,0,2,0,0,2,2,2004,2010,580,0
 2705200,Messias,AL,0,2,0,0,2,2,2000,2008,500,0
+2705705,Olho d'Água das Flores,AL,0,1,1,0,2,2,2004,2022,0,0
 2706406,Pão de Açúcar,AL,1,0,1,0,2,2,2004,2022,97,0
 2707206,Poço das Trincheiras,AL,1,1,0,0,2,2,2004,2020,446,0
 2708204,São Brás,AL,0,2,0,0,2,2,1992,2004,138,0
 2708956,Senador Rui Palmeira,AL,1,1,0,0,2,2,2004,2009,0,0
+2709004,Tanque d'Arca,AL,0,1,1,0,2,2,2009,2022,15,0
 2709103,Taquarana,AL,0,1,1,0,2,2,2009,2022,87,0
-2800100,Amparo de São Francisco,SE,1,1,0,0,2,2,1992,2004,0,0
+2800100,Amparo do São Francisco,SE,1,1,0,0,2,2,1992,2004,0,0
 2801108,Canhoba,SE,1,1,0,0,2,2,1992,2004,0,0
 2802403,Gararu,SE,2,0,0,0,2,2,1992,2004,78,0
 2804706,Nossa Senhora de Lourdes,SE,2,0,0,0,2,2,1992,2004,0,0
@@ -1369,7 +1367,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2303931,Choró,CE,2,0,0,0,2,1,2009,2009,202,0
 2304954,Guaiúba,CE,0,0,1,1,2,1,2022,2022,0,0
 2401909,Caiçara do Rio do Vento,RN,0,0,2,0,2,1,2024,2024,2,0
-2406205,Lagoa dAnta,RN,2,0,0,0,2,1,2004,2004,75,0
+2406205,Lagoa d'Anta,RN,2,0,0,0,2,1,2004,2004,75,0
 2506202,Frei Martinho,PB,0,2,0,0,2,1,2004,2004,41,0
 2511806,Pirpirituba,PB,0,2,0,0,2,1,2004,2004,120,2
 2511905,Pitimbu,PB,0,2,0,0,2,1,2004,2004,2071,0
@@ -1387,10 +1385,9 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1100031,Cabixi,RO,0,0,1,0,1,1,2018,2018,0,0
 1100056,Cerejeiras,RO,1,0,0,0,1,1,2025,2025,6,0
 1100064,Colorado do Oeste,RO,0,1,0,0,1,1,1996,1996,0,0
-1100148,Nova Brasilândia D`Oeste,RO,1,0,0,0,1,1,2023,2023,0,0
 1100155,Ouro Preto do Oeste,RO,1,0,0,0,1,1,2009,2009,0,0
 1100262,Rio Crespo,RO,0,0,1,0,1,1,2025,2025,0,0
-1100296,Santa Luzia DOeste,RO,1,0,0,0,1,1,2013,2013,0,0
+1100296,Santa Luzia D'Oeste,RO,1,0,0,0,1,1,2013,2013,0,0
 1100304,Vilhena,RO,0,0,1,0,1,1,2022,2022,0,0
 1100379,Alto Alegre dos Parecis,RO,0,0,1,0,1,1,2021,2021,2,0
 1100809,Candeias do Jamari,RO,1,0,0,0,1,1,2019,2019,254,0
@@ -1405,12 +1402,11 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1501501,Benevides,PA,0,0,1,0,1,1,2019,2019,0,0
 1501758,Brejo Grande do Araguaia,PA,0,1,0,0,1,1,2009,2009,0,0
 1502608,Colares,PA,0,0,1,0,1,1,2024,2024,2719,0
-1502954,Eldorado dos Carajás,PA,0,0,1,0,1,1,2023,2023,486,0
 1503408,Inhangapi,PA,0,1,0,0,1,1,2009,2009,11,0
 1504109,Magalhães Barata,PA,0,0,1,0,1,1,2024,2024,0,0
 1504950,Nova Esperança do Piriá,PA,0,0,1,0,1,1,2025,2025,387,0
 1506112,Quatipuru,PA,0,0,1,0,1,1,2025,2025,929,0
-1506500,Santa Isabel do Pará,PA,0,0,1,0,1,1,2023,2023,0,0
+1506500,Santa Izabel do Pará,PA,0,0,1,0,1,1,2023,2023,0,0
 1506906,Santarém Novo,PA,0,0,1,0,1,1,2025,2025,370,0
 1507953,Tailândia,PA,0,1,0,0,1,1,2013,2013,0,0
 1508209,Vigia,PA,0,0,1,0,1,1,2025,2025,2240,0
@@ -1458,7 +1454,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1707009,Dianópolis,TO,1,0,0,0,1,1,2022,2022,0,0
 1707553,Fátima,TO,1,0,0,0,1,1,2022,2022,0,0
 1707652,Figueirópolis,TO,1,0,0,0,1,1,2022,2022,0,0
-1708254,Fortaleza do Tabocão,TO,1,0,0,0,1,1,2022,2022,0,0
+1708254,Tabocão,TO,1,0,0,0,1,1,2022,2022,0,0
 1708304,Goianorte,TO,1,0,0,0,1,1,2022,2022,0,0
 1709500,Gurupi,TO,1,0,0,0,1,1,2022,2022,0,0
 1709807,Ipueiras,TO,1,0,0,0,1,1,2022,2022,0,0
@@ -1485,7 +1481,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 1715507,Oliveira de Fátima,TO,1,0,0,0,1,1,2022,2022,0,0
 1715754,Palmeirópolis,TO,1,0,0,0,1,1,2022,2022,0,0
 1716109,Paraíso do Tocantins,TO,1,0,0,0,1,1,2022,2022,0,0
-1716307,Pau D`Arco,TO,1,0,0,0,1,1,2022,2022,0,0
+1716307,Pau D'Arco,TO,1,0,0,0,1,1,2022,2022,0,0
 1716604,Peixe,TO,1,0,0,0,1,1,2022,2022,0,0
 1716653,Pequizeiro,TO,1,0,0,0,1,1,2022,2022,0,0
 1716703,Colméia,TO,1,0,0,0,1,1,2022,2022,0,0
@@ -1600,12 +1596,12 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2206704,Nazaré do Piauí,PI,0,1,0,0,1,1,2004,2004,0,0
 2206803,Nossa Senhora dos Remédios,PI,0,1,0,0,1,1,2004,2004,0,0
 2207009,Oeiras,PI,0,1,0,0,1,1,2004,2004,0,0
-2207108,Olho DÁgua do Piauí,PI,0,1,0,0,1,1,2009,2009,0,0
+2207108,Olho D'Água do Piauí,PI,0,1,0,0,1,1,2009,2009,0,0
 2207306,Paes Landim,PI,0,1,0,0,1,1,2008,2008,0,0
 2207405,Palmeira do Piauí,PI,1,0,0,0,1,1,2002,2002,0,0
 2207553,Paquetá,PI,0,1,0,0,1,1,2004,2004,0,0
 2207777,Patos do Piauí,PI,0,1,0,0,1,1,2004,2004,0,0
-2207793,Pau DArco do Piauí,PI,1,0,0,0,1,1,2008,2008,41,0
+2207793,Pau D'Arco do Piauí,PI,1,0,0,0,1,1,2008,2008,41,0
 2207959,Nova Santa Rita,PI,1,0,0,0,1,1,2008,2008,0,0
 2208551,Porto Alegre do Piauí,PI,0,1,0,0,1,1,2004,2004,0,0
 2208700,Redenção do Gurguéia,PI,1,0,0,0,1,1,2008,2008,100,0
@@ -1640,7 +1636,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2303659,Catunda,CE,1,0,0,0,1,1,2009,2009,0,0
 2304236,Croatá,CE,0,1,0,0,1,1,2009,2009,5,0
 2304269,Deputado Irapuan Pinheiro,CE,0,0,1,0,1,1,2023,2023,0,0
-2304277,Ererê,CE,0,1,0,0,1,1,2009,2009,0,0
+2304277,Ereré,CE,0,1,0,0,1,1,2009,2009,0,0
 2304459,Fortim,CE,1,0,0,0,1,1,2009,2009,0,0
 2304509,Frecheirinha,CE,1,0,0,0,1,1,2009,2009,170,0
 2304608,General Sampaio,CE,1,0,0,0,1,1,2009,2009,90,0
@@ -1697,7 +1693,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2407252,Major Sales,RN,1,0,0,0,1,1,2004,2004,142,0
 2407609,Messias Targino,RN,0,1,0,0,1,1,2008,2008,0,0
 2407906,Monte das Gameleiras,RN,1,0,0,0,1,1,2004,2004,0,0
-2408409,Olho dÁgua do Borges,RN,0,1,0,0,1,1,2008,2008,70,0
+2408409,Olho d'Água do Borges,RN,0,1,0,0,1,1,2008,2008,70,0
 2408508,Ouro Branco,RN,0,1,0,0,1,1,2004,2004,0,0
 2409407,Pau dos Ferros,RN,1,0,0,0,1,1,2004,2004,0,0
 2409605,Pedra Preta,RN,1,0,0,0,1,1,2009,2009,0,0
@@ -1837,18 +1833,14 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2705002,Mata Grande,AL,0,1,0,0,1,1,2009,2009,100,0
 2705309,Minador do Negrão,AL,0,0,1,0,1,1,2022,2022,8,0
 2705408,Monteirópolis,AL,0,1,0,0,1,1,2004,2004,134,0
-2705705,Olho D`Água das Flores,AL,0,0,1,0,1,1,2022,2022,0,0
-2705705,Olho dÁgua das Flores,AL,0,1,0,0,1,1,2004,2004,0,0
-2705804,Olho dÁgua do Casado,AL,0,1,0,0,1,1,2009,2009,0,0
-2705903,Olho dÁgua Grande,AL,1,0,0,0,1,1,2004,2004,0,0
+2705804,Olho d'Água do Casado,AL,0,1,0,0,1,1,2009,2009,0,0
+2705903,Olho d'Água Grande,AL,1,0,0,0,1,1,2004,2004,0,0
 2706000,Olivença,AL,0,1,0,0,1,1,2004,2004,134,1
 2706109,Ouro Branco,AL,1,0,0,0,1,1,2004,2004,71,0
 2706208,Palestina,AL,1,0,0,0,1,1,2004,2004,0,0
 2706422,Pariconha,AL,0,1,0,0,1,1,2009,2009,0,0
 2707107,Piranhas,AL,0,1,0,0,1,1,2004,2004,0,0
 2708402,São José da Tapera,AL,1,0,0,0,1,1,2004,2004,0,0
-2709004,Tanque D`Arca,AL,0,0,1,0,1,1,2022,2022,15,0
-2709004,Tanque dArca,AL,0,1,0,0,1,1,2009,2009,0,0
 2801009,Campo do Brito,SE,0,0,1,0,1,1,2025,2025,0,0
 2801306,Capela,SE,0,0,1,0,1,1,2025,2025,0,3
 2801405,Carira,SE,0,0,1,0,1,1,2017,2017,1,0
@@ -1858,7 +1850,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2802304,Frei Paulo,SE,0,0,1,0,1,1,2025,2025,0,0
 2802809,Indiaroba,SE,0,0,0,1,1,1,2020,2020,0,0
 2803005,Itabaianinha,SE,0,0,1,0,1,1,2022,2022,0,0
-2803203,Itaporanga dAjuda,SE,1,0,0,0,1,1,2004,2004,0,0
+2803203,Itaporanga d'Ajuda,SE,1,0,0,0,1,1,2004,2004,0,0
 2803302,Japaratuba,SE,0,0,1,0,1,1,2019,2019,44,0
 2804201,Monte Alegre de Sergipe,SE,1,0,0,0,1,1,2004,2004,0,0
 2804458,Nossa Senhora Aparecida,SE,0,0,1,0,1,1,2019,2019,0,0
@@ -1889,7 +1881,7 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2908507,Conceição do Jacuípe,BA,0,0,1,0,1,1,2022,2022,0,0
 2909208,Coronel João Sá,BA,1,0,0,0,1,1,2019,2019,2409,0
 2909703,Cristópolis,BA,0,1,0,0,1,1,1997,1997,0,0
-2910057,Dias dÁvila,BA,0,1,0,0,1,1,2010,2010,390,0
+2910057,Dias d'Ávila,BA,0,1,0,0,1,1,2010,2010,390,0
 2910776,Feira da Mata,BA,0,1,0,0,1,1,1992,1992,0,0
 2911105,Formosa do Rio Preto,BA,0,1,0,0,1,1,1992,1992,0,0
 2911253,Gavião,BA,1,0,0,0,1,1,2004,2004,415,1
@@ -1903,14 +1895,12 @@ cod_ibge,municipio,uf,Inundação,Enxurrada,Chuvas intensas,Alagamento,total_reg
 2914505,Irará,BA,0,1,0,0,1,1,2010,2010,101,0
 2915353,Itaguaçu da Bahia,BA,1,0,0,0,1,1,2022,2022,400,0
 2916856,Itatim,BA,0,1,0,0,1,1,1997,1997,0,0
-2917334,Iuiú,BA,0,0,1,0,1,1,2022,2022,0,0
 2917409,Jacaraci,BA,1,0,0,0,1,1,1992,1992,0,0
 2918902,Lajedão,BA,0,0,1,0,1,1,2021,2021,0,0
 2919405,Licínio de Almeida,BA,0,0,1,0,1,1,2023,2023,10,0
 2921005,Mata de São João,BA,0,1,0,0,1,1,2007,2007,0,0
 2921500,Monte Santo,BA,0,0,1,0,1,1,2024,2024,0,0
 2922052,Mulungu do Morro,BA,0,1,0,0,1,1,1992,1992,0,0
-2922250,Muquém de São Francisco,BA,0,0,1,0,1,1,2022,2022,0,0
 2922730,Nova Fátima,BA,0,1,0,0,1,1,1997,1997,0,0
 2923035,Novo Horizonte,BA,0,0,1,0,1,1,2021,2021,0,0
 2923050,Novo Triunfo,BA,0,1,0,0,1,1,2017,2017,79,0

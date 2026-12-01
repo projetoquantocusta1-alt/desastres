@@ -75,7 +75,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 2404507,Guamaré,RN,0,3,3,2,2022,2024,0,0
 2309300,Nova Russas,CE,0,3,3,1,2022,2022,0,0
 2402006,Caicó,RN,1,2,3,1,2021,2021,0,0
-1100015,Alta Floresta D`Oeste,RO,0,2,2,2,2024,2025,0,0
+1100015,Alta Floresta D'Oeste,RO,0,2,2,2,2024,2025,0,0
 1100023,Ariquemes,RO,1,1,2,2,1998,2024,0,0
 1100122,Ji-Paraná,RO,1,1,2,2,1998,2024,0,0
 1100338,Nova Mamoré,RO,0,2,2,2,2021,2024,8,0
@@ -118,7 +118,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 1504802,Monte Alegre,PA,1,1,2,2,2017,2024,0,0
 1504950,Nova Esperança do Piriá,PA,0,2,2,2,2024,2025,0,0
 1505031,Novo Progresso,PA,0,2,2,2,2022,2024,0,0
-1505551,Pau D`Arco,PA,1,1,2,2,2024,2025,4,0
+1505551,Pau D'Arco,PA,1,1,2,2,2024,2025,4,0
 1505809,Portel,PA,0,2,2,2,2024,2025,400,0
 1506138,Redenção,PA,1,1,2,2,2024,2025,5,0
 1506807,Santarém,PA,2,0,2,2,2019,2020,0,0
@@ -184,7 +184,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 2932804,Utinga,BA,2,0,2,2,2015,2020,0,0
 2933406,Wagner,BA,2,0,2,2,2015,2020,0,0
 1100189,Pimenta Bueno,RO,0,2,2,1,2024,2024,0,0
-1101484,São Felipe D`Oeste,RO,0,2,2,1,2024,2024,0,0
+1101484,São Felipe D'Oeste,RO,0,2,2,1,2024,2024,0,0
 1501204,Baião,PA,0,2,2,1,2024,2024,0,0
 1505437,Ourilândia do Norte,PA,1,1,2,1,2024,2024,0,0
 1505502,Paragominas,PA,1,1,2,1,2024,2024,0,0
@@ -201,19 +201,19 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 1100064,Colorado do Oeste,RO,0,1,1,1,2024,2024,0,0
 1100072,Corumbiara,RO,0,1,1,1,2024,2024,0,0
 1100080,Costa Marques,RO,0,1,1,1,2024,2024,0,0
-1100098,Espigão D`Oeste,RO,0,1,1,1,2024,2024,0,0
+1100098,Espigão D'Oeste,RO,0,1,1,1,2024,2024,0,0
 1100106,Guajará-Mirim,RO,0,1,1,1,2024,2024,0,0
-1100130,Machadinho D`Oeste,RO,0,1,1,1,2024,2024,0,0
-1100148,Nova Brasilândia D`Oeste,RO,0,1,1,1,2024,2024,0,0
+1100130,Machadinho D'Oeste,RO,0,1,1,1,2024,2024,0,0
+1100148,Nova Brasilândia D'Oeste,RO,0,1,1,1,2024,2024,0,0
 1100155,Ouro Preto do Oeste,RO,0,1,1,1,2024,2024,0,0
 1100205,Porto Velho,RO,0,1,1,1,2024,2024,0,0
 1100254,Presidente Médici,RO,0,1,1,1,2024,2024,0,0
 1100262,Rio Crespo,RO,0,1,1,1,2024,2024,0,0
 1100288,Rolim de Moura,RO,0,1,1,1,2024,2024,0,0
-1100296,Santa Luzia D`Oeste,RO,0,1,1,1,2024,2024,0,0
+1100296,Santa Luzia D'Oeste,RO,0,1,1,1,2024,2024,0,0
 1100304,Vilhena,RO,0,1,1,1,2024,2024,0,0
 1100320,São Miguel do Guaporé,RO,0,1,1,1,2024,2024,0,0
-1100346,Alvorada D`Oeste,RO,0,1,1,1,2024,2024,0,0
+1100346,Alvorada D'Oeste,RO,0,1,1,1,2024,2024,0,0
 1100379,Alto Alegre dos Parecis,RO,0,1,1,1,2024,2024,0,0
 1100452,Buritis,RO,0,1,1,1,2024,2024,0,0
 1100502,Novo Horizonte do Oeste,RO,0,1,1,1,2024,2024,0,0
@@ -253,7 +253,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 1400456,Pacaraima,RR,1,0,1,1,2003,2003,0,0
 1400472,Rorainópolis,RR,0,1,1,1,2016,2016,0,0
 1400506,São João da Baliza,RR,0,1,1,1,2016,2016,0,0
-1400605,São Luiz,RR,0,1,1,1,2016,2016,0,0
+1400605,São Luiz do Anauá,RR,0,1,1,1,2016,2016,0,0
 1500107,Abaetetuba,PA,0,1,1,1,2024,2024,0,0
 1500131,Abel Figueiredo,PA,0,1,1,1,2024,2024,0,0
 1500305,Afuá,PA,0,1,1,1,2024,2024,0,0
@@ -361,7 +361,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 1707553,Fátima,TO,0,1,1,1,2024,2024,0,0
 1707652,Figueirópolis,TO,0,1,1,1,2024,2024,0,0
 1707702,Filadélfia,TO,0,1,1,1,2024,2024,0,0
-1708254,Fortaleza do Tabocão,TO,0,1,1,1,2024,2024,0,0
+1708254,Tabocão,TO,0,1,1,1,2024,2024,0,0
 1708304,Goianorte,TO,0,1,1,1,2024,2024,0,0
 1709005,Goiatins,TO,0,1,1,1,2024,2024,0,0
 1709302,Guaraí,TO,0,1,1,1,2024,2024,0,0
@@ -392,7 +392,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 1715705,Palmeirante,TO,0,1,1,1,2024,2024,0,0
 1715754,Palmeirópolis,TO,0,1,1,1,2024,2024,0,0
 1716109,Paraíso do Tocantins,TO,0,1,1,1,2024,2024,0,0
-1716307,Pau D`Arco,TO,0,1,1,1,2024,2024,0,0
+1716307,Pau D'Arco,TO,0,1,1,1,2024,2024,0,0
 1716505,Pedro Afonso,TO,0,1,1,1,2024,2024,0,0
 1716604,Peixe,TO,0,1,1,1,2024,2024,0,0
 1716653,Pequizeiro,TO,0,1,1,1,2024,2024,0,0
@@ -464,7 +464,7 @@ cod_ibge,municipio,uf,Incêndio em área protegida,Incêndio em outras áreas,to
 2405603,Jardim de Piranhas,RN,0,1,1,1,2021,2021,0,0
 2406106,Jucurutu,RN,0,1,1,1,2023,2023,0,0
 2407302,Marcelino Vieira,RN,0,1,1,1,2021,2021,0,0
-2408409,Olho dÁgua do Borges,RN,0,1,1,1,2020,2020,0,0
+2408409,Olho d'Água do Borges,RN,0,1,1,1,2020,2020,0,0
 2408904,Parelhas,RN,0,1,1,1,2020,2020,0,0
 2409308,Patu,RN,0,1,1,1,2019,2019,0,0
 2410207,Portalegre,RN,1,0,1,1,2019,2019,0,0

@@ -27,6 +27,8 @@ Não existe código "cheia" no COBRADE: o que a população chama de cheia é re
 como Inundação (12100). Para o projeto de previsão por rio, a categoria mais relevante
 é Inundação; enxurrada/alagamento/chuvas intensas ficam como contexto.
 """
+import json
+
 import pandas as pd
 
 from src import config
@@ -85,6 +87,11 @@ def processar(bruto: pd.DataFrame) -> pd.DataFrame:
     })
     for orig, novo in COLUNAS_NUM.items():
         out[novo] = _num(df[orig]) if orig in df else 0
+
+    # O Atlas grafa alguns nomes de formas diferentes (ex.: "D`Oeste" e "DOeste"), o que partiria
+    # o município em duas linhas nos rankings. Usamos o nome oficial do IBGE, pelo código.
+    nomes = {str(m["id"]): m["nome"] for m in json.load(open(config.RAW / "ibge" / "municipios.json", encoding="utf-8"))}
+    out["municipio"] = out["cod_ibge"].map(nomes).fillna(out["municipio"])
 
     # Remove duplicatas exatas de município + tipo + data (mesmo evento registrado 2x)
     antes = len(out)

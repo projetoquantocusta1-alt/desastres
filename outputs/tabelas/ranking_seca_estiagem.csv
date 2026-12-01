@@ -59,6 +59,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2600203,Afrânio,PE,23,1,24,24,1993,2025,0,0
 2601607,Belém do São Francisco,PE,24,0,24,24,1998,2025,0,0
 2606507,Iati,PE,23,1,24,24,1993,2025,0,0
+2606903,Iguaracy,PE,19,5,24,24,1993,2025,0,0
 2608750,Lagoa Grande,PE,24,0,24,24,1998,2025,0,0
 2609303,Mirandiba,PE,21,3,24,24,1993,2025,0,0
 2612208,Salgueiro,PE,22,2,24,24,1993,2025,0,0
@@ -125,7 +126,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2601201,Arcoverde,PE,22,1,23,23,1993,2025,0,0
 2602001,Bodocó,PE,22,1,23,23,1993,2025,0,0
 2605301,Exu,PE,22,1,23,23,1998,2025,0,0
-2606903,Iguaracy,PE,18,5,23,23,1993,2025,0,0
 2607307,Ipubi,PE,22,1,23,23,1993,2025,0,0
 2610400,Parnamirim,PE,22,1,23,23,1993,2025,0,0
 2610905,Pesqueira,PE,22,1,23,23,1993,2025,0,0
@@ -193,6 +193,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2506509,Gurjão,PB,19,3,22,22,2001,2025,0,0
 2506905,Itabaiana,PB,18,4,22,22,1993,2025,0,0
 2507705,Juazeirinho,PB,18,4,22,22,1993,2025,0,0
+2508703,Mãe d'Água,PB,19,3,22,22,1993,2025,0,0
 2510105,Nova Floresta,PB,18,4,22,22,1993,2025,0,0
 2510303,Nova Palmeira,PB,19,3,22,22,1993,2025,0,0
 2510600,Ouro Velho,PB,17,5,22,22,1993,2025,0,0
@@ -200,6 +201,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2511400,Picuí,PB,19,3,22,22,1993,2025,0,0
 2512036,Poço Dantas,PB,20,2,22,22,2002,2025,0,0
 2512200,Prata,PB,17,5,22,22,1993,2025,0,0
+2512606,Quixaba,PB,18,4,22,22,1993,2025,0,0
 2512804,Riacho dos Cavalos,PB,18,4,22,22,1993,2025,0,0
 2513406,Santa Luzia,PB,18,4,22,22,1993,2025,0,0
 2513653,Joca Claudino,PB,18,4,22,22,2001,2025,0,0
@@ -318,6 +320,8 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2702553,Estrela de Alagoas,AL,10,11,21,21,1993,2025,0,0
 2703106,Igaci,AL,12,9,21,21,1993,2024,0,0
 2705408,Monteirópolis,AL,9,12,21,21,1993,2025,0,0
+2705705,Olho d'Água das Flores,AL,11,10,21,21,1993,2025,0,0
+2705804,Olho d'Água do Casado,AL,13,8,21,21,1993,2025,0,0
 2706109,Ouro Branco,AL,13,8,21,21,1993,2025,0,0
 2707206,Poço das Trincheiras,AL,12,9,21,21,1993,2025,0,0
 2802304,Frei Paulo,SE,7,14,21,21,1993,2025,0,0
@@ -339,6 +343,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2920304,Malhada de Pedras,BA,19,2,21,21,1993,2025,0,0
 2920403,Manoel Vitorino,BA,14,7,21,21,1992,2025,0,0
 2921401,Mirangaba,BA,17,4,21,21,1993,2024,0,0
+2922250,Muquém do São Francisco,BA,18,3,21,21,1993,2025,0,0
 2923357,Ourolândia,BA,19,2,21,21,1993,2025,0,0
 2925006,Planalto,BA,20,1,21,21,1993,2025,0,0
 2925709,Presidente Jânio Quadros,BA,20,1,21,21,1993,2025,0,0
@@ -351,11 +356,13 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2206506,Monsenhor Hipólito,PI,11,10,21,20,1992,2025,0,0
 2207959,Nova Santa Rita,PI,12,9,21,20,1998,2025,0,0
 2210003,São João do Piauí,PI,13,8,21,20,1992,2025,0,0
+2515401,São Vicente do Seridó,PB,19,2,21,20,2002,2025,0,0
 2211506,Vera Mendes,PI,11,9,20,20,1998,2025,0,0
 2300705,Alto Santo,CE,12,8,20,20,1993,2025,0,0
 2301505,Arneiroz,CE,9,11,20,20,1993,2025,0,0
 2303709,Caucaia,CE,13,7,20,20,1993,2025,0,0
 2304269,Deputado Irapuan Pinheiro,CE,12,8,20,20,1993,2025,0,0
+2306306,Itapajé,CE,17,3,20,20,1993,2025,0,0
 2310902,Piquet Carneiro,CE,10,10,20,20,1993,2025,0,0
 2313104,Tabuleiro do Norte,CE,9,11,20,20,1999,2025,0,0
 2401008,Apodi,RN,12,8,20,20,1993,2025,0,0
@@ -366,6 +373,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2404804,Ipueira,RN,11,9,20,20,1993,2025,0,0
 2405702,Jardim do Seridó,RN,10,10,20,20,1993,2025,0,0
 2407005,Luís Gomes,RN,10,10,20,20,1993,2025,0,0
+2408409,Olho d'Água do Borges,RN,12,8,20,20,1993,2025,0,0
 2409100,Passa e Fica,RN,10,10,20,20,1993,2025,0,0
 2409704,Pedro Avelino,RN,10,10,20,20,1993,2025,0,0
 2413805,Taboleiro Grande,RN,10,10,20,20,1993,2025,0,0
@@ -388,7 +396,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2513604,Santana dos Garrotes,PB,17,3,20,20,1993,2025,0,0
 2513851,Santo André,PB,18,2,20,20,2001,2024,0,0
 2514305,São José de Caiana,PB,16,4,20,20,1993,2025,0,0
-2515401,São Vicente do Seridó,PB,18,2,20,20,2002,2025,0,0
 2516151,Sossêgo,PB,17,3,20,20,2002,2025,0,0
 2516607,Tavares,PB,18,2,20,20,1993,2025,0,0
 2517407,Zabelê,PB,16,4,20,20,2001,2024,0,0
@@ -399,6 +406,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2607109,Ingazeira,PE,20,0,20,20,2001,2025,0,0
 2612703,Santa Maria do Cambucá,PE,19,1,20,20,1993,2025,0,0
 2612802,Santa Terezinha,PE,19,1,20,20,1993,2025,0,0
+2613107,São Caitano,PE,19,1,20,20,1993,2025,0,0
 2614501,Surubim,PE,18,2,20,20,1993,2025,0,0
 2702900,Girau do Ponciano,AL,9,11,20,20,1993,2025,0,0
 2705309,Minador do Negrão,AL,13,7,20,20,1993,2025,0,0
@@ -412,7 +420,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2910701,Euclides da Cunha,BA,17,3,20,20,1992,2022,0,0
 2921054,Matina,BA,16,4,20,20,1992,2025,0,0
 2921500,Monte Santo,BA,19,1,20,20,1992,2025,0,0
-2922250,Muquém do São Francisco,BA,17,3,20,20,1993,2025,0,0
 2924702,Piripá,BA,19,1,20,20,1993,2025,0,0
 2925808,Queimadas,BA,17,3,20,20,1992,2025,0,0
 2925956,Rafael Jambeiro,BA,19,1,20,20,1993,2023,0,0
@@ -425,7 +432,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2208007,Picos,PI,12,7,19,19,1992,2025,0,0
 2208106,Pimenteiras,PI,11,8,19,19,1992,2025,0,0
 2304103,Crateús,CE,12,7,19,19,1993,2024,0,0
-2306306,Itapajé,CE,16,3,19,19,1993,2025,0,0
 2310001,Palhano,CE,13,6,19,19,1993,2021,0,0
 2310407,Paramoti,CE,10,9,19,19,1993,2025,0,0
 2311900,Saboeiro,CE,9,10,19,19,1993,2025,0,0
@@ -437,9 +443,11 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2403400,Equador,RN,10,9,19,19,1993,2025,0,0
 2403806,Florânia,RN,11,8,19,19,1993,2025,0,0
 2405207,Janduís,RN,10,9,19,19,1993,2025,0,0
+2405306,Januário Cicco,RN,10,9,19,19,2001,2025,0,0
 2405504,Jardim de Angicos,RN,10,9,19,19,1993,2025,0,0
 2406007,José da Penha,RN,10,9,19,19,1993,2025,0,0
 2406106,Jucurutu,RN,10,9,19,19,1993,2025,0,0
+2406205,Lagoa d'Anta,RN,9,10,19,19,1993,2025,0,0
 2406403,Lagoa de Velhos,RN,9,10,19,19,1993,2025,0,0
 2407609,Messias Targino,RN,10,9,19,19,1993,2025,0,0
 2408508,Ouro Branco,RN,10,9,19,19,1993,2025,0,0
@@ -489,6 +497,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2910859,Filadélfia,BA,17,2,19,19,1992,2021,0,0
 2911253,Gavião,BA,15,4,19,19,1993,2025,0,0
 2911709,Guanambi,BA,15,4,19,19,1993,2023,0,0
+2917334,Iuiu,BA,19,0,19,19,1993,2025,0,0
 2917706,Jaguarari,BA,18,1,19,19,1992,2025,0,0
 2918407,Juazeiro,BA,18,1,19,19,1993,2025,0,0
 2918753,Lagoa Real,BA,18,1,19,19,1993,2025,0,0
@@ -533,9 +542,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2504801,Coremas,PB,16,2,18,18,2001,2025,0,0
 2506806,Ingá,PB,16,2,18,18,2001,2022,0,0
 2507408,Jericó,PB,17,1,18,18,2001,2025,0,0
-2508703,Mãe dÁgua,PB,15,3,18,18,1993,2021,0,0
 2509396,Maturéia,PB,16,2,18,18,2001,2025,0,0
-2512606,Quixaba,PB,14,4,18,18,1993,2021,0,0
 2513943,São Domingos do Cariri,PB,14,4,18,18,1993,2023,0,0
 2515807,Serra Redonda,PB,14,4,18,18,1993,2022,0,0
 2600807,Altinho,PE,17,1,18,18,1993,2025,0,0
@@ -553,7 +560,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2614709,Tacaimbó,PE,17,1,18,18,1993,2025,0,0
 2616001,Venturosa,PE,17,1,18,18,1993,2025,0,0
 2702009,Coité do Nóia,AL,11,7,18,18,1993,2025,0,0
-2705705,Olho dÁgua das Flores,AL,8,10,18,18,1993,2021,0,0
 2807402,Tobias Barreto,SE,8,10,18,18,1993,2025,0,0
 2902609,Baixa Grande,BA,17,1,18,18,1992,2025,215,0
 2903235,Barro Alto,BA,18,0,18,18,1992,2025,0,0
@@ -589,7 +595,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2303204,Caririaçu,CE,9,8,17,17,1993,2025,0,0
 2303501,Cascavel,CE,8,9,17,17,1993,2022,0,0
 2400109,Acari,RN,9,8,17,17,1993,2025,0,0
-2400208,Açu,RN,7,10,17,17,1993,2025,0,0
+2400208,Assú,RN,7,10,17,17,1993,2025,0,0
 2400307,Afonso Bezerra,RN,9,8,17,17,1993,2025,0,0
 2400604,Almino Afonso,RN,9,8,17,17,1993,2025,0,0
 2400901,Antônio Martins,RN,9,8,17,17,1993,2025,0,0
@@ -618,6 +624,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2505600,Diamante,PB,15,2,17,17,1993,2025,0,0
 2509156,Marizópolis,PB,15,2,17,17,2001,2024,0,0
 2509800,Mulungu,PB,13,4,17,17,1993,2022,0,0
+2510402,Olho d'Água,PB,14,3,17,17,1993,2024,0,0
 2510907,Paulista,PB,13,4,17,17,1993,2023,0,0
 2513802,Santa Teresinha,PB,14,3,17,17,1993,2023,0,0
 2513984,São Francisco,PB,16,1,17,17,2001,2025,0,0
@@ -634,7 +641,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2612505,Santa Cruz do Capibaribe,PE,15,2,17,17,1993,2025,0,0
 2613206,São João,PE,16,1,17,17,1993,2025,0,0
 2615706,Triunfo,PE,14,3,17,17,1993,2025,0,0
-2705804,Olho dÁgua do Casado,AL,9,8,17,17,1993,2021,0,0
 2706208,Palestina,AL,12,5,17,17,1993,2024,0,0
 2900405,Água Fria,BA,14,3,17,17,1992,2025,0,0
 2901700,Antônio Cardoso,BA,16,1,17,17,1993,2023,0,0
@@ -643,7 +649,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2906402,Candeal,BA,16,1,17,17,1992,2025,0,0
 2914703,Itaberaba,BA,14,3,17,17,1993,2025,0,0
 2915353,Itaguaçu da Bahia,BA,16,1,17,17,1992,2025,0,0
-2917334,Iuiu,BA,17,0,17,17,1993,2021,0,0
 2918100,Jeremoabo,BA,15,2,17,17,1992,2023,0,0
 2921203,Miguel Calmon,BA,16,1,17,17,1992,2025,0,0
 2921708,Morro do Chapéu,BA,14,3,17,17,1992,2025,0,0
@@ -677,11 +682,11 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2311355,Quixelô,CE,9,7,16,16,1993,2019,0,0
 2312601,São Luís do Curu,CE,11,5,16,16,1993,2018,0,0
 2313757,Umirim,CE,10,6,16,16,1993,2019,0,0
+2401305,Campo Grande,RN,6,10,16,16,2001,2025,0,0
 2401701,Bom Jesus,RN,8,8,16,16,1993,2025,0,0
 2401859,Caiçara do Norte,RN,8,8,16,16,1998,2025,0,0
 2406908,Lucrécia,RN,6,10,16,16,1993,2025,0,0
 2408003,Mossoró,RN,8,8,16,16,1993,2025,0,0
-2408409,Olho dÁgua do Borges,RN,9,7,16,16,1993,2021,0,0
 2409308,Patu,RN,7,9,16,16,1993,2025,0,0
 2409407,Pau dos Ferros,RN,8,8,16,16,1993,2025,0,0
 2409506,Pedra Grande,RN,9,7,16,16,1993,2025,0,0
@@ -710,7 +715,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2608800,Lajedo,PE,15,1,16,16,1993,2025,0,0
 2609154,Manari,PE,16,0,16,16,1998,2025,0,0
 2610509,Passira,PE,16,0,16,16,1993,2025,0,0
-2613107,São Caitano,PE,15,1,16,16,1993,2021,0,0
 2615102,Terezinha,PE,15,1,16,16,1993,2025,0,0
 2807006,São Miguel do Aleixo,SE,9,7,16,16,1993,2019,0,0
 2900355,Adustina,BA,14,2,16,16,1992,2025,0,0
@@ -748,7 +752,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2204709,Inhuma,PI,9,6,15,15,1992,2025,20,0
 2210979,Tanque do Piauí,PI,11,4,15,15,1998,2025,0,0
 2301851,Banabuiú,CE,7,8,15,15,1993,2019,0,0
-2304277,Ererê,CE,9,6,15,15,1993,2025,0,0
+2304277,Ereré,CE,9,6,15,15,1993,2025,0,0
 2305266,Ibaretama,CE,8,7,15,15,1993,2025,0,0
 2305332,Ibicuitinga,CE,8,7,15,15,1993,2025,0,0
 2305357,Icapuí,CE,7,8,15,15,1993,2020,0,0
@@ -762,8 +766,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2403905,Francisco Dantas,RN,6,9,15,15,1993,2025,0,0
 2404408,Grossos,RN,7,8,15,15,1993,2025,0,0
 2404903,Itaú,RN,6,9,15,15,1993,2025,0,0
-2405306,Januário Cicco,RN,8,7,15,15,2001,2021,0,0
-2406205,Lagoa dAnta,RN,8,7,15,15,1993,2021,0,0
 2406601,Lagoa Salgada,RN,8,7,15,15,1993,2025,0,0
 2408706,Paraú,RN,7,8,15,15,1993,2025,0,0
 2409209,Passagem,RN,9,6,15,15,1993,2021,0,0
@@ -835,7 +837,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2504207,Catingueira,PB,12,2,14,14,1993,2025,0,0
 2506400,Gurinhém,PB,11,3,14,14,1993,2021,0,0
 2506608,Ibiara,PB,10,4,14,14,1993,2025,0,0
-2510402,Olho dÁgua,PB,11,3,14,14,1993,2021,0,0
 2515930,Sertãozinho,PB,12,2,14,14,2001,2022,0,0
 2603702,Canhotinho,PE,12,2,14,14,1993,2025,0,0
 2606002,Garanhuns,PE,13,1,14,14,1993,2020,0,0
@@ -917,6 +918,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2923050,Novo Triunfo,BA,10,3,13,13,1992,2019,0,0
 2923100,Olindina,BA,13,0,13,13,1992,2023,0,0
 2924603,Pindobaçu,BA,12,1,13,13,1993,2025,0,0
+2928505,Santa Terezinha,BA,12,1,13,13,1993,2025,0,0
 2930501,Serrinha,BA,12,1,13,13,1993,2018,0,0
 2932408,Uibaí,BA,12,1,13,13,1992,2025,0,0
 2202752,Colônia do Gurguéia,PI,9,4,13,12,1993,2025,101,0
@@ -941,7 +943,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2311702,Reriutaba,CE,5,7,12,12,1993,2019,0,0
 2313500,Trairi,CE,8,4,12,12,1993,2018,0,0
 2400703,Alto do Rodrigues,RN,4,8,12,12,1993,2025,0,0
-2401305,Augusto Severo,RN,4,8,12,12,2001,2021,0,0
 2401800,Brejinho,RN,6,6,12,12,1993,2021,0,0
 2402907,Coronel João Pessoa,RN,4,8,12,12,1993,2025,0,0
 2404101,Galinhos,RN,4,8,12,12,1998,2025,0,0
@@ -953,9 +954,10 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2513356,Santa Inês,PB,10,2,12,12,2001,2021,0,0
 2602308,Bonito,PE,11,1,12,12,1993,2025,0,0
 2613602,São José do Egito,PE,12,0,12,12,1993,2025,0,0
+2613800,São Vicente Férrer,PE,10,2,12,12,1993,2022,0,0
 2700300,Arapiraca,AL,8,4,12,12,1993,2022,0,0
-2705903,Olho dÁgua Grande,AL,6,6,12,12,1993,2020,0,0
-2802601,Gracho Cardoso,SE,4,8,12,12,1993,2021,0,0
+2705903,Olho d'Água Grande,AL,6,6,12,12,1993,2020,0,0
+2802601,Graccho Cardoso,SE,4,8,12,12,1993,2021,0,0
 2805000,Pedra Mole,SE,5,7,12,12,1993,2025,0,0
 2902807,Barra da Estiva,BA,12,0,12,12,1993,2019,0,0
 2904001,Boninal,BA,12,0,12,12,1993,2025,0,0
@@ -965,7 +967,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2919603,Macajuba,BA,12,0,12,12,1993,2018,0,0
 2924009,Paulo Afonso,BA,9,3,12,12,1992,2025,0,0
 2924306,Piatã,BA,11,1,12,12,1993,2018,0,0
-2928505,Santa Terezinha,BA,11,1,12,12,1993,2020,0,0
 2929909,Seabra,BA,8,4,12,12,1993,2018,0,0
 2208809,Regeneração,PI,8,4,12,11,1992,2025,0,0
 2210102,São José do Peixe,PI,8,4,12,11,1992,2025,0,0
@@ -995,7 +996,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2511806,Pirpirituba,PB,9,2,11,11,2001,2022,0,0
 2512721,Pedro Régis,PB,10,1,11,11,2001,2018,0,0
 2610103,Palmeirina,PE,10,1,11,11,1993,2022,0,0
-2613800,São Vicente Férrer,PE,9,2,11,11,1993,2021,0,0
 2806008,Ribeirópolis,SE,3,8,11,11,1993,2022,0,0
 2807105,Simão Dias,SE,7,4,11,11,1993,2019,0,0
 2900504,Érico Cardoso,BA,10,1,11,11,1993,2019,0,0
@@ -1041,6 +1041,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2200103,Agricolândia,PI,7,2,9,9,1992,2014,0,0
 2200301,Alto Longá,PI,8,1,9,9,1992,2016,0,0
 2200509,Amarante,PI,5,4,9,9,1992,2025,0,0
+2201176,Barra D'Alcântara,PI,7,2,9,9,1998,2025,0,0
 2201960,Brasileira,PI,7,2,9,9,1993,2016,0,0
 2202208,Campo Maior,PI,7,2,9,9,1992,2016,0,0
 2203107,Cristino Castro,PI,4,5,9,9,1992,2025,0,0
@@ -1082,7 +1083,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2202737,Coivaras,PI,7,2,9,8,1993,2016,0,0
 2301000,Aquiraz,CE,4,5,9,8,1993,2017,0,0
 2200400,Altos,PI,6,2,8,8,1992,2015,0,0
-2201176,Barra DAlcântara,PI,7,1,8,8,1998,2016,0,0
 2201408,Barro Duro,PI,5,3,8,8,1992,2025,0,0
 2201507,Batalha,PI,7,1,8,8,1992,2014,0,0
 2201919,Bom Princípio do Piauí,PI,5,3,8,8,1993,2015,0,0
@@ -1187,7 +1187,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2206357,Milton Brandão,PI,6,0,6,6,1998,2016,0,0
 2206670,Morro do Chapéu do Piauí,PI,5,1,6,6,1993,2016,0,0
 2206696,Murici dos Portelas,PI,5,1,6,6,1998,2025,0,0
-2207108,Olho DÁgua do Piauí,PI,6,0,6,6,1998,2014,0,0
+2207108,Olho D'Água do Piauí,PI,6,0,6,6,1998,2014,0,0
 2209757,São Gonçalo do Gurguéia,PI,3,3,6,6,1998,2025,0,0
 2210383,São Miguel da Baixa Grande,PI,6,0,6,6,1998,2015,100,0
 2301901,Barbalha,CE,5,1,6,6,1993,2013,265,0
@@ -1255,7 +1255,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2205854,Madeiro,PI,5,0,5,5,1998,2014,0,0
 2206753,Nossa Senhora de Nazaré,PI,5,0,5,5,2002,2016,0,0
 2206803,Nossa Senhora dos Remédios,PI,4,1,5,5,1992,2016,0,0
-2207793,Pau DArco do Piauí,PI,5,0,5,5,2002,2016,5,0
+2207793,Pau D'Arco do Piauí,PI,5,0,5,5,2002,2016,5,0
 2208908,Ribeiro Gonçalves,PI,3,2,5,5,1992,2024,0,0
 2209450,Santo Antônio dos Milagres,PI,4,1,5,5,1999,2013,0,0
 2209971,São João do Arraial,PI,5,0,5,5,1998,2014,0,0
@@ -1280,7 +1280,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2708105,Santana do Mundaú,AL,2,3,5,5,1993,2017,0,0
 2709103,Taquarana,AL,5,0,5,5,1993,2018,0,0
 2709301,União dos Palmares,AL,2,3,5,5,1993,2017,0,0
-2800100,Amparo de São Francisco,SE,4,1,5,5,1993,2018,0,0
+2800100,Amparo do São Francisco,SE,4,1,5,5,1993,2018,0,0
 2801306,Capela,SE,2,3,5,5,1993,2018,0,0
 2804102,Moita Bonita,SE,3,2,5,5,1993,2018,0,0
 2805802,Riachão do Dantas,SE,2,3,5,5,1993,2017,0,0
@@ -1316,7 +1316,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1400282,Iracema,RR,4,0,4,4,2010,2024,0,0
 1400308,Mucajaí,RR,4,0,4,4,2010,2024,0,0
 1400407,Normandia,RR,4,0,4,4,2010,2024,0,0
-1400605,São Luiz,RR,4,0,4,4,2009,2025,0,0
+1400605,São Luiz do Anauá,RR,4,0,4,4,2009,2025,0,0
 1400704,Uiramutã,RR,4,0,4,4,2009,2024,0,0
 1500404,Alenquer,PA,4,0,4,4,2005,2024,251,0
 1502855,Curuá,PA,4,0,4,4,2005,2025,0,0
@@ -1349,17 +1349,10 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2306256,Itaitinga,CE,0,4,4,4,1993,2017,0,0
 2307650,Maracanaú,CE,1,3,4,4,2012,2017,0,0
 2310258,Paraipaba,CE,1,3,4,4,1993,2014,0,0
-2401305,Campo Grande,RN,2,2,4,4,2022,2025,0,0
 2401404,Baía Formosa,RN,0,4,4,4,2014,2018,0,0
-2405306,Boa Saúde,RN,2,2,4,4,2022,2025,0,0
-2406205,Lagoa D`Anta,RN,1,3,4,4,2022,2025,0,0
-2408409,Olho-D`Água do Borges,RN,3,1,4,4,2022,2025,0,0
 2507101,Itapororoca,PB,1,3,4,4,2012,2015,0,0
-2508703,Mãe D`Água,PB,4,0,4,4,2022,2025,0,0
-2512606,Quixabá,PB,4,0,4,4,2022,2025,0,0
 2512762,Riachão do Poço,PB,1,3,4,4,2001,2023,0,0
 2609501,Nazaré da Mata,PE,4,0,4,4,1993,2025,0,0
-2613107,São Caetano,PE,4,0,4,4,2022,2025,0,0
 2615300,Timbaúba,PE,4,0,4,4,1993,2025,0,0
 2700409,Atalaia,AL,2,2,4,4,1993,2017,0,0
 2701001,Boca da Mata,AL,1,3,4,4,1993,2017,0,0
@@ -1368,7 +1361,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2703809,Joaquim Gomes,AL,1,3,4,4,1993,2017,0,0
 2704807,Maribondo,AL,3,1,4,4,1993,2017,0,0
 2705507,Murici,AL,2,2,4,4,1993,2017,0,0
-2705804,Olho D`Água do Casado,AL,4,0,4,4,2022,2025,0,0
 2708204,São Brás,AL,3,1,4,4,1993,2017,0,0
 2708808,São Sebastião,AL,3,1,4,4,1993,2020,0,0
 2709400,Viçosa,AL,0,4,4,4,1999,2017,0,0
@@ -1486,11 +1478,10 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2207702,Parnaíba,PI,1,2,3,3,1992,1998,0,0
 2211001,Teresina,PI,1,2,3,3,1992,2025,0,0
 2309805,Pacoti,CE,1,2,3,3,2012,2014,0,0
-2401206,Arês,RN,0,3,3,3,2014,2017,0,0
+2401206,Arez,RN,0,3,3,3,2014,2017,0,0
 2407500,Maxaranguape,RN,0,3,3,3,2016,2025,0,0
 2413201,Senador Georgino Avelino,RN,0,3,3,3,2014,2018,0,0
 2414209,Tibau do Sul,RN,1,2,3,3,2001,2017,0,0
-2510402,Olho D`Água,PB,3,0,3,3,2022,2024,0,0
 2600708,Aliança,PE,3,0,3,3,1993,2013,0,0
 2601300,Barra de Guabiraba,PE,2,1,3,3,1993,2017,0,0
 2603603,Camutanga,PE,3,0,3,3,1998,2025,0,0
@@ -1504,12 +1495,11 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2703908,Jundiá,AL,1,2,3,3,1993,2017,0,0
 2705101,Matriz de Camaragibe,AL,1,2,3,3,1993,1999,0,0
 2705200,Messias,AL,1,2,3,3,1993,2017,0,0
-2705705,Olho D`Água das Flores,AL,3,0,3,3,2022,2025,0,0
 2707305,Porto Calvo,AL,1,2,3,3,1993,1999,0,0
 2707701,Rio Largo,AL,1,2,3,3,1993,2017,0,0
 2708303,São José da Laje,AL,1,2,3,3,1993,2017,0,0
 2708501,São Luís do Quitunde,AL,2,1,3,3,1993,1999,0,0
-2709004,Tanque dArca,AL,2,1,3,3,2013,2020,0,0
+2709004,Tanque d'Arca,AL,2,1,3,3,2013,2020,0,0
 2800407,Arauá,SE,1,2,3,3,1993,2013,0,0
 2801603,Cedro de São João,SE,1,2,3,3,1993,2016,0,0
 2802908,Itabaiana,SE,0,3,3,3,1993,1999,0,0
@@ -1535,20 +1525,20 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1100064,Colorado do Oeste,RO,2,0,2,2,2023,2024,0,0
 1100072,Corumbiara,RO,2,0,2,2,2023,2024,0,0
 1100080,Costa Marques,RO,2,0,2,2,2023,2024,0,0
-1100098,Espigão D`Oeste,RO,2,0,2,2,2023,2024,0,0
+1100098,Espigão D'Oeste,RO,2,0,2,2,2023,2024,0,0
 1100122,Ji-Paraná,RO,2,0,2,2,2023,2024,0,0
-1100130,Machadinho D`Oeste,RO,2,0,2,2,2023,2024,0,0
-1100148,Nova Brasilândia D`Oeste,RO,2,0,2,2,2023,2024,0,0
+1100130,Machadinho D'Oeste,RO,2,0,2,2,2023,2024,0,0
+1100148,Nova Brasilândia D'Oeste,RO,2,0,2,2,2023,2024,0,0
 1100155,Ouro Preto do Oeste,RO,2,0,2,2,2023,2024,0,0
 1100205,Porto Velho,RO,2,0,2,2,2023,2024,0,0
 1100254,Presidente Médici,RO,2,0,2,2,2023,2024,0,0
 1100262,Rio Crespo,RO,2,0,2,2,2023,2024,0,0
 1100288,Rolim de Moura,RO,2,0,2,2,2023,2024,0,0
-1100296,Santa Luzia D`Oeste,RO,2,0,2,2,2023,2024,0,0
+1100296,Santa Luzia D'Oeste,RO,2,0,2,2,2023,2024,0,0
 1100304,Vilhena,RO,2,0,2,2,2023,2024,0,0
 1100320,São Miguel do Guaporé,RO,2,0,2,2,2023,2024,0,0
 1100338,Nova Mamoré,RO,2,0,2,2,2023,2024,0,0
-1100346,Alvorada D`Oeste,RO,2,0,2,2,2023,2024,0,0
+1100346,Alvorada D'Oeste,RO,2,0,2,2,2023,2024,0,0
 1100379,Alto Alegre dos Parecis,RO,2,0,2,2,2023,2024,0,0
 1100403,Alto Paraíso,RO,2,0,2,2,2023,2024,0,0
 1100452,Buritis,RO,2,0,2,2,2023,2024,0,0
@@ -1568,7 +1558,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1101450,Parecis,RO,2,0,2,2,2023,2024,0,0
 1101468,Pimenteiras do Oeste,RO,2,0,2,2,2023,2024,0,0
 1101476,Primavera de Rondônia,RO,2,0,2,2,2023,2024,0,0
-1101484,São Felipe D`Oeste,RO,2,0,2,2,2023,2024,0,0
+1101484,São Felipe D'Oeste,RO,2,0,2,2,2023,2024,0,0
 1101492,São Francisco do Guaporé,RO,2,0,2,2,2023,2024,0,0
 1101500,Seringueiras,RO,2,0,2,2,2023,2024,0,0
 1101559,Teixeirópolis,RO,2,0,2,2,2023,2024,0,0
@@ -1593,6 +1583,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1504901,Muaná,PA,2,0,2,2,2024,2025,0,0
 1504976,Nova Ipixuna,PA,2,0,2,2,2023,2024,0,0
 1505502,Paragominas,PA,2,0,2,2,2023,2024,0,0
+1505551,Pau D'Arco,PA,1,1,2,2,2007,2024,22,0
 1505700,Ponta de Pedras,PA,2,0,2,2,2023,2024,388,0
 1506195,Rurópolis,PA,2,0,2,2,2023,2024,0,0
 1506559,Santa Luzia do Pará,PA,2,0,2,2,2023,2024,0,0
@@ -1717,7 +1708,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2912905,Ibirataia,BA,2,0,2,2,1995,2024,0,0
 2915106,Itagi,BA,2,0,2,2,1995,1998,0,0
 2915205,Itagibá,BA,2,0,2,2,1998,2019,0,0
-2917334,Iuiú,BA,2,0,2,2,2023,2025,0,0
 2917904,Jandaíra,BA,2,0,2,2,2013,2020,0,0
 2918209,Jiquiriçá,BA,2,0,2,2,1995,1998,0,0
 2919702,Macarani,BA,2,0,2,2,1996,2001,0,0
@@ -1729,7 +1719,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2932101,Ubaíra,BA,2,0,2,2,2001,2019,0,0
 2101400,Balsas,MA,2,0,2,1,2016,2016,0,0
 2931707,Terra Nova,BA,1,1,2,1,2013,2013,0,0
-1100015,Alta Floresta D`Oeste,RO,1,0,1,1,2023,2023,0,0
+1100015,Alta Floresta D'Oeste,RO,1,0,1,1,2023,2023,0,0
 1400100,Boa Vista,RR,1,0,1,1,2010,2010,0,0
 1500131,Abel Figueiredo,PA,1,0,1,1,2025,2025,488,0
 1500800,Ananindeua,PA,1,0,1,1,2025,2025,0,0
@@ -1757,8 +1747,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1505205,Oeiras do Pará,PA,1,0,1,1,2024,2024,0,0
 1505403,Ourém,PA,1,0,1,1,2024,2024,172,0
 1505437,Ourilândia do Norte,PA,1,0,1,1,2024,2024,0,0
-1505551,Pau DArco,PA,0,1,1,1,2007,2007,2,0
-1505551,Pau D`Arco,PA,1,0,1,1,2024,2024,20,0
 1505635,Piçarra,PA,1,0,1,1,2017,2017,0,0
 1505650,Placas,PA,1,0,1,1,2023,2023,0,0
 1506500,Santa Izabel do Pará,PA,1,0,1,1,2025,2025,0,0
@@ -1801,7 +1789,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1707553,Fátima,TO,1,0,1,1,2024,2024,0,0
 1707702,Filadélfia,TO,1,0,1,1,2024,2024,0,0
 1708205,Formoso do Araguaia,TO,1,0,1,1,2024,2024,0,0
-1708254,Fortaleza do Tabocão,TO,1,0,1,1,2024,2024,0,0
+1708254,Tabocão,TO,1,0,1,1,2024,2024,0,0
 1708304,Goianorte,TO,1,0,1,1,2024,2024,0,0
 1709005,Goiatins,TO,1,0,1,1,2024,2024,0,0
 1709302,Guaraí,TO,1,0,1,1,2024,2024,0,0
@@ -1831,7 +1819,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 1715507,Oliveira de Fátima,TO,1,0,1,1,2024,2024,0,0
 1715705,Palmeirante,TO,1,0,1,1,2024,2024,0,0
 1716109,Paraíso do Tocantins,TO,1,0,1,1,2024,2024,0,0
-1716307,Pau D`Arco,TO,1,0,1,1,2024,2024,0,0
+1716307,Pau D'Arco,TO,1,0,1,1,2024,2024,0,0
 1716505,Pedro Afonso,TO,1,0,1,1,2024,2024,0,0
 1716604,Peixe,TO,1,0,1,1,2024,2024,0,0
 1716653,Pequizeiro,TO,1,0,1,1,2024,2024,0,0
@@ -1898,7 +1886,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2106631,Matões do Norte,MA,1,0,1,1,2013,2013,0,0
 2106805,Mirinzal,MA,0,1,1,1,1993,1993,0,0
 2107308,Nova Iorque,MA,1,0,1,1,2013,2013,0,0
-2107407,Olho dÁgua das Cunhãs,MA,1,0,1,1,2016,2016,71,0
+2107407,Olho d'Água das Cunhãs,MA,1,0,1,1,2016,2016,71,0
 2107456,Olinda Nova do Maranhão,MA,1,0,1,1,2013,2013,0,0
 2108108,Paulo Ramos,MA,1,0,1,1,2013,2013,0,0
 2108256,Pedro do Rosário,MA,1,0,1,1,2013,2013,0,0
@@ -1926,17 +1914,14 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2112407,Turiaçu,MA,1,0,1,1,2024,2024,0,0
 2112506,Tutóia,MA,1,0,1,1,2010,2010,0,0
 2112803,Viana,MA,1,0,1,1,2013,2013,0,0
-2201176,Barra D`Alcântara,PI,0,1,1,1,2025,2025,0,0
 2304285,Eusébio,CE,0,1,1,1,2017,2017,0,0
 2305100,Guaramiranga,CE,0,1,1,1,1993,1993,0,0
-2306306,Itapagé,CE,1,0,1,1,2022,2022,0,0
 2403251,Parnamirim,RN,0,1,1,1,2017,2017,0,0
 2403608,Extremoz,RN,0,1,1,1,2017,2017,0,0
 2408102,Natal,RN,0,1,1,1,2025,2025,0,0
 2501807,Bayeux,PB,1,0,1,1,2013,2013,0,0
 2507903,Juripiranga,PB,0,1,1,1,1993,1993,0,0
 2511202,Pedras de Fogo,PB,0,1,1,1,1993,1993,0,0
-2515401,Seridó,PB,1,0,1,1,2022,2022,0,0
 2600054,Abreu e Lima,PE,1,0,1,1,2021,2021,0,0
 2601409,Barreiros,PE,1,0,1,1,1998,1998,0,0
 2602704,Buenos Aires,PE,1,0,1,1,1998,1998,0,0
@@ -1945,7 +1930,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2604809,Cortês,PE,1,0,1,1,1998,1998,0,0
 2605905,Gameleira,PE,1,0,1,1,1998,1998,0,0
 2606101,Glória do Goitá,PE,1,0,1,1,1998,1998,0,0
-2606903,Iguaraci,PE,1,0,1,1,2022,2022,0,0
 2607208,Ipojuca,PE,1,0,1,1,2025,2025,0,0
 2607802,Itaquitinga,PE,1,0,1,1,1993,1993,0,0
 2607950,Jaqueira,PE,1,0,1,1,2013,2013,0,0
@@ -1957,7 +1941,6 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2611903,Rio Formoso,PE,1,0,1,1,1998,1998,0,0
 2612901,São Benedito do Sul,PE,1,0,1,1,1998,1998,0,0
 2613404,São José da Coroa Grande,PE,1,0,1,1,1998,1998,0,0
-2613800,São Vicente Ferrer,PE,1,0,1,1,2022,2022,0,0
 2614857,Tamandaré,PE,1,0,1,1,1998,1998,0,0
 2700508,Barra de Santo Antônio,AL,0,1,1,1,1993,1993,0,0
 2701357,Campestre,AL,0,1,1,1,1999,1999,0,0
@@ -1980,7 +1963,7 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2802106,Estância,SE,1,0,1,1,1993,1993,0,0
 2802502,General Maynard,SE,1,0,1,1,1993,1993,0,0
 2802700,Ilha das Flores,SE,1,0,1,1,1993,1993,0,0
-2803203,Itaporanga dAjuda,SE,1,0,1,1,1993,1993,0,0
+2803203,Itaporanga d'Ajuda,SE,1,0,1,1,1993,1993,0,0
 2803302,Japaratuba,SE,1,0,1,1,1993,1993,0,0
 2804003,Maruim,SE,1,0,1,1,1993,1993,0,0
 2804805,Nossa Senhora do Socorro,SE,1,0,1,1,1993,1993,0,0
@@ -2025,11 +2008,9 @@ cod_ibge,municipio,uf,Estiagem,Seca,total_registros,anos_com_registro,primeiro_a
 2918902,Lajedão,BA,1,0,1,1,2017,2017,0,0
 2919553,Luís Eduardo Magalhães,BA,1,0,1,1,2016,2016,0,0
 2922003,Mucuri,BA,0,1,1,1,1996,1996,0,0
-2922250,Muquém de São Francisco,BA,1,0,1,1,2022,2022,0,0
 2923001,Nova Viçosa,BA,1,0,1,1,2013,2013,0,0
 2925501,Prado,BA,1,0,1,1,2019,2019,0,0
 2927804,Santa Cruz da Vitória,BA,0,1,1,1,1994,1994,0,0
-2928505,Santa Teresinha,BA,1,0,1,1,2025,2025,0,0
 2928901,São Desidério,BA,1,0,1,1,2016,2016,0,0
 2929107,São Felipe,BA,1,0,1,1,2017,2017,0,0
 2929404,São Miguel das Matas,BA,1,0,1,1,2017,2017,0,0

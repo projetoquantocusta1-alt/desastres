@@ -225,7 +225,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2311264,Quiterianópolis,CE,3,3,3,2004,2009,285,0
 2311355,Quixelô,CE,3,3,3,2004,2009,84,0
 2313401,Tianguá,CE,3,3,3,2004,2009,212,0
-2400208,Açu,RN,3,3,3,2004,2019,2155,0
+2400208,Assú,RN,3,3,3,2004,2019,2155,0
 2407203,Macau,RN,3,3,3,2006,2009,718,0
 2407500,Maxaranguape,RN,3,3,3,2000,2009,805,0
 2408003,Mossoró,RN,3,3,3,2004,2023,4058,1
@@ -274,6 +274,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2709202,Traipu,AL,3,3,2,2004,2022,3,0
 2313807,Uruburetama,CE,3,3,1,2024,2024,9,0
 1100023,Ariquemes,RO,2,2,2,2022,2024,115,0
+1100148,Nova Brasilândia D'Oeste,RO,2,2,2,2015,2023,0,0
 1100924,Chupinguaia,RO,2,2,2,2011,2014,0,0
 1200351,Marechal Thaumaturgo,AC,2,2,2,2024,2025,2422,0
 1200393,Porto Walter,AC,2,2,2,2021,2024,1487,0
@@ -410,7 +411,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2313609,Ubajara,CE,2,2,2,2008,2009,35,0
 2313906,Uruoca,CE,2,2,2,2008,2009,180,0
 2400802,Angicos,RN,2,2,2,2004,2008,0,0
-2401305,Augusto Severo,RN,2,2,2,2004,2011,0,0
+2401305,Campo Grande,RN,2,2,2,2004,2011,0,0
 2401404,Baía Formosa,RN,2,2,2,2004,2007,215,0
 2401453,Baraúna,RN,2,2,2,2004,2009,66,0
 2401800,Brejinho,RN,2,2,2,2000,2007,215,0
@@ -489,18 +490,16 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2301851,Banabuiú,CE,2,2,1,2009,2009,162,0
 2303931,Choró,CE,2,2,1,2009,2009,202,0
 2306009,Iracema,CE,2,2,1,2004,2004,148,2
-2406205,Lagoa dAnta,RN,2,2,1,2004,2004,75,0
+2406205,Lagoa d'Anta,RN,2,2,1,2004,2004,75,0
 2407005,Luís Gomes,RN,2,2,1,2004,2004,931,0
 2616100,Verdejante,PE,2,2,1,2004,2004,0,0
 2800605,Barra dos Coqueiros,SE,2,2,1,2023,2023,5,0
 2806503,Santa Rosa de Lima,SE,2,2,1,2019,2019,28,0
 1100056,Cerejeiras,RO,1,1,1,2025,2025,6,0
-1100098,Espigão DOeste,RO,1,1,1,2017,2017,0,0
-1100130,Machadinho DOeste,RO,1,1,1,2006,2006,116,0
-1100148,Nova Brasilândia DOeste,RO,1,1,1,2015,2015,0,0
-1100148,Nova Brasilândia D`Oeste,RO,1,1,1,2023,2023,0,0
+1100098,Espigão D'Oeste,RO,1,1,1,2017,2017,0,0
+1100130,Machadinho D'Oeste,RO,1,1,1,2006,2006,116,0
 1100155,Ouro Preto do Oeste,RO,1,1,1,2009,2009,0,0
-1100296,Santa Luzia DOeste,RO,1,1,1,2013,2013,0,0
+1100296,Santa Luzia D'Oeste,RO,1,1,1,2013,2013,0,0
 1100452,Buritis,RO,1,1,1,2015,2015,3200,0
 1100700,Campo Novo de Rondônia,RO,1,1,1,2023,2023,89,0
 1100809,Candeias do Jamari,RO,1,1,1,2019,2019,254,0
@@ -508,7 +507,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 1400282,Iracema,RR,1,1,1,2011,2011,0,0
 1400308,Mucajaí,RR,1,1,1,2011,2011,0,0
 1400506,São João da Baliza,RR,1,1,1,2011,2011,0,0
-1400605,São Luiz,RR,1,1,1,2011,2011,0,0
+1400605,São Luiz do Anauá,RR,1,1,1,2011,2011,0,0
 1400704,Uiramutã,RR,1,1,1,2011,2011,0,0
 1500131,Abel Figueiredo,PA,1,1,1,2017,2017,11,0
 1501253,Bannach,PA,1,1,1,1997,1997,0,0
@@ -576,7 +575,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 1707553,Fátima,TO,1,1,1,2022,2022,0,0
 1707652,Figueirópolis,TO,1,1,1,2022,2022,0,0
 1707702,Filadélfia,TO,1,1,1,2022,2022,0,0
-1708254,Fortaleza do Tabocão,TO,1,1,1,2022,2022,0,0
+1708254,Tabocão,TO,1,1,1,2022,2022,0,0
 1708304,Goianorte,TO,1,1,1,2022,2022,0,0
 1709302,Guaraí,TO,1,1,1,2022,2022,0,0
 1709500,Gurupi,TO,1,1,1,2022,2022,0,0
@@ -607,7 +606,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 1715705,Palmeirante,TO,1,1,1,2022,2022,0,0
 1715754,Palmeirópolis,TO,1,1,1,2022,2022,0,0
 1716109,Paraíso do Tocantins,TO,1,1,1,2022,2022,0,0
-1716307,Pau D`Arco,TO,1,1,1,2022,2022,0,0
+1716307,Pau D'Arco,TO,1,1,1,2022,2022,0,0
 1716604,Peixe,TO,1,1,1,2022,2022,0,0
 1716653,Pequizeiro,TO,1,1,1,2022,2022,0,0
 1716703,Colméia,TO,1,1,1,2022,2022,0,0
@@ -731,7 +730,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2206951,Novo Santo Antônio,PI,1,1,1,2008,2008,0,0
 2207405,Palmeira do Piauí,PI,1,1,1,2002,2002,0,0
 2207504,Palmeirais,PI,1,1,1,2009,2009,1000,0
-2207793,Pau DArco do Piauí,PI,1,1,1,2008,2008,41,0
+2207793,Pau D'Arco do Piauí,PI,1,1,1,2008,2008,41,0
 2207959,Nova Santa Rita,PI,1,1,1,2008,2008,0,0
 2208650,Queimada Nova,PI,1,1,1,2004,2004,0,0
 2208700,Redenção do Gurguéia,PI,1,1,1,2008,2008,100,0
@@ -818,7 +817,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2400307,Afonso Bezerra,RN,1,1,1,2009,2009,144,0
 2400604,Almino Afonso,RN,1,1,1,2004,2004,114,0
 2400901,Antônio Martins,RN,1,1,1,2004,2004,444,0
-2401206,Arês,RN,1,1,1,2000,2000,0,0
+2401206,Arez,RN,1,1,1,2000,2000,0,0
 2401503,Barcelona,RN,1,1,1,2004,2004,0,0
 2401602,Bento Fernandes,RN,1,1,1,2008,2008,0,0
 2401701,Bom Jesus,RN,1,1,1,2004,2004,48,0
@@ -994,7 +993,7 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2703601,Japaratinga,AL,1,1,1,2000,2000,0,0
 2704500,Maragogi,AL,1,1,1,2022,2022,375,0
 2705507,Murici,AL,1,1,1,2022,2022,2755,0
-2705903,Olho dÁgua Grande,AL,1,1,1,2004,2004,0,0
+2705903,Olho d'Água Grande,AL,1,1,1,2004,2004,0,0
 2706109,Ouro Branco,AL,1,1,1,2004,2004,71,0
 2706208,Palestina,AL,1,1,1,2004,2004,0,0
 2706406,Pão de Açúcar,AL,1,1,1,2004,2004,0,0
@@ -1004,13 +1003,13 @@ cod_ibge,municipio,uf,Inundação,total_registros,anos_com_registro,primeiro_ano
 2708402,São José da Tapera,AL,1,1,1,2004,2004,0,0
 2708709,São Miguel dos Milagres,AL,1,1,1,2000,2000,0,0
 2708956,Senador Rui Palmeira,AL,1,1,1,2004,2004,0,0
-2800100,Amparo de São Francisco,SE,1,1,1,2004,2004,0,0
+2800100,Amparo do São Francisco,SE,1,1,1,2004,2004,0,0
 2800704,Brejo Grande,SE,1,1,1,2004,2004,0,0
 2801108,Canhoba,SE,1,1,1,2004,2004,0,0
 2801207,Canindé de São Francisco,SE,1,1,1,2004,2004,0,0
 2801603,Cedro de São João,SE,1,1,1,2004,2004,0,0
 2802908,Itabaiana,SE,1,1,1,2009,2009,35,0
-2803203,Itaporanga dAjuda,SE,1,1,1,2004,2004,0,0
+2803203,Itaporanga d'Ajuda,SE,1,1,1,2004,2004,0,0
 2804201,Monte Alegre de Sergipe,SE,1,1,1,2004,2004,0,0
 2804409,Neópolis,SE,1,1,1,2004,2004,0,0
 2804805,Nossa Senhora do Socorro,SE,1,1,1,2020,2020,0,0
