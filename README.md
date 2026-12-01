@@ -12,6 +12,7 @@ um sistema de previsão do nível dos rios nas cidades mais afetadas.
 |---|---|---|
 | 1 | Estrutura do projeto e downloads por script | ✅ concluída |
 | 2 | Inventário de eventos: ranking, sazonalidade e mapa | ✅ concluída |
+| 2b | Queimadas: focos de satélite do INPE por município | ✅ concluída |
 | 3 | Rede hidrográfica (BHO) dos ~20 municípios mais afetados | ⏳ |
 | 4 | Estações da ANA por bacia (período de dados, % de falhas) | ⏳ |
 | 5 | Análise exploratória em bacias piloto (defasagem rio acima → cidade) | ⏳ |
@@ -24,9 +25,10 @@ Requer Python 3.11+.
 
 ```bash
 pip install -r requirements.txt
-python -m src.download          # baixa o Atlas (~86 MB) e as malhas do IBGE (~5 MB)
+python -m src.download          # Atlas (~86 MB), malhas IBGE (~5 MB), focos INPE (~130 MB), ONI
 python -m src.eventos           # limpa e classifica os eventos -> data/processed/
 python -m src.analise_eventos   # tabelas, figuras e mapa -> outputs/
+python -m src.queimadas         # focos de queimada por município -> data/processed/ e outputs/
 ```
 
 `data/raw` e `data/processed` não são versionados: os scripts recriam tudo. Cada download
@@ -38,7 +40,7 @@ fica registrado em `data/raw/downloads_log.csv`, com URL, data e hora (UTC), tam
 data/raw/         dados brutos, como baixados (não versionado)
 data/processed/   dados limpos (não versionado)
 notebooks/        explorações
-src/              código: config.py, download.py, eventos.py, analise_eventos.py
+src/              código: config.py, download.py, eventos.py, analise_eventos.py, queimadas.py
 outputs/          tabelas (csv), figuras (png) e mapas interativos (html)
 ```
 
@@ -52,7 +54,8 @@ outputs/          tabelas (csv), figuras (png) e mapas interativos (html)
 | ANA – HidroWeb (serviço `telemetriaws1.ana.gov.br/ServiceANA.asmx`) | séries diárias de cota, vazão e chuva, inventário de estações (etapas 4 e 5) | ✅ testado sem cadastro. A API nova (HidroWebService) exige cadastro |
 | ANA – Base Hidrográfica Ottocodificada (BHO) | rede de rios e bacias (etapa 3) | ✅ catálogo acessível. O tamanho será avaliado antes de baixar |
 | CHIRPS (UCSB) | chuva em grade para preencher lacunas | ✅ servidor acessível |
-| NOAA CPC – índice ONI | anos de El Niño e La Niña | ✅ |
+| NOAA CPC – [índice ONI](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt) | anos de El Niño e La Niña | ✅ (baixado de novo a cada execução, pois é atualizado todo mês) |
+| [INPE – BDQueimadas](https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/Brasil_sat_ref/), focos anuais do satélite de referência, 2003–2025 | queimadas por município | ✅ CSV compactado por ano, sem cadastro |
 | INMET – BDMEP | estações meteorológicas | ⚠️ sem resposta (a conexão expira). Alternativa: pluviômetros da ANA (rede mais densa) e CHIRPS |
 | ERA5 (Copernicus) | reanálise climática | exige chave gratuita. Só será usado se necessário |
 
@@ -121,3 +124,44 @@ A segunda é mais robusta, porque uma mesma seca longa pode gerar vários decret
    integrado.
 6. **Os valores de danos** (desabrigados, prejuízos) são autodeclarados e incompletos.
    O Atlas mantém um log de correções (`2026.08-logs-correcoes.xlsx`).
+
+## Etapa 2b: queimadas (INPE)
+
+O Atlas registra poucos incêndios (veja a limitação 5 acima). Por isso, o fogo é medido com os
+**focos de calor do INPE**: pontos de ~1 km em que o satélite detectou fogo ativo.
+
+- **Satélite de referência:** usamos só os focos do satélite de referência (AQUA, passagem da tarde),
+  que é sempre o mesmo. Assim a série é comparável entre anos. O número absoluto é menor que o total
+  de queimadas: serve para comparar anos, meses e municípios, não para contar incêndios.
+- **Ligação ao município:** cada foco é ligado ao município pelas **coordenadas** (junção espacial com a
+  malha do IBGE), e não pelo nome. Cerca de 10 a 30 focos por ano caem fora dos polígonos
+  (no mar ou na borda) e são descartados.
+- **Densidade:** municípios grandes têm mais focos só por serem grandes. Por isso a tabela e o mapa
+  também trazem **focos por 100 km² por ano**.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `outputs/tabelas/focos_ranking_municipios.csv` | focos por município: total, média anual, densidade, ano de pico |
+| `outputs/tabelas/focos_uf_ano.csv`, `focos_uf_mes.csv` | focos por UF e ano, e por UF e mês |
+| `outputs/tabelas/focos_vs_oni_ano.csv` | focos por ano × índice ONI |
+| `outputs/figuras/focos_serie_anual_vs_atlas.png` | focos por ano comparados com os registros do Atlas |
+| `outputs/figuras/focos_sazonalidade_uf.png` | mês das queimadas em cada UF |
+| `outputs/figuras/focos_ranking_municipios.png` | os 25 municípios com mais focos |
+| `outputs/figuras/focos_mapa_densidade.png` | mapa de focos por 100 km² por ano |
+| `outputs/figuras/focos_vs_el_nino.png` | focos por ano × El Niño/La Niña |
+| `outputs/mapas/mapa_queimadas.html` | mapa interativo (abrir no navegador) |
+
+**Primeiras observações**
+- **No Norte, o fogo caiu muito desde o pico de 2003–2007** (de 120 a 165 mil focos por ano para 50 a 100 mil),
+  junto com a queda do desmatamento. Houve uma volta forte em 2024 (126 mil) e uma queda brusca em 2025 (41 mil).
+- **A temporada é bem definida:** agosto a outubro no AC, AM, RO, PA e TO; outubro a dezembro no
+  CE, PB, PE e RN; e de dezembro a março em RR, SE e AL, por causa do regime de chuvas diferente.
+- **El Niño explica pouco** do total anual (Spearman +0,33 no Norte e +0,07 no Nordeste, com 23 anos).
+  Os grandes anos de fogo (2005, 2010) foram secas causadas pelo aquecimento do **Atlântico Norte**,
+  não do Pacífico, e o desmatamento pesa tanto quanto o clima. Um índice do Atlântico (por exemplo, o AMO
+  ou o gradiente de temperatura do Atlântico tropical) pode ser testado depois.
+- **Os registros de seca do Atlas não servem como medida de clima** para esse cruzamento: no Norte
+  quase não há registro de seca antes de 2023, e no Nordeste o número de registros cresce por causa da notificação.
+
+**Limitações:** nuvens e fumaça escondem focos; fogo rasteiro, rápido ou sob a copa das árvores pode
+não ser detectado; e um mesmo incêndio grande gera muitos focos.

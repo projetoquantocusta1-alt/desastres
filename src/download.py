@@ -71,12 +71,27 @@ def baixar_malhas(forcar: bool = False) -> None:
            config.RAW / "ibge" / "municipios.json", forcar)
 
 
+def baixar_focos_inpe(forcar: bool = False) -> None:
+    for ano in config.INPE_ANOS:
+        url = config.INPE_FOCOS_URL.format(ano=ano)
+        baixar(f"INPE BDQueimadas – focos {ano} (satélite de referência)", url,
+               config.RAW / "inpe" / f"focos_br_ref_{ano}.zip", forcar)
+
+
+def baixar_oni(forcar: bool = False) -> Path:
+    # Arquivo pequeno e atualizado todo mês: baixamos sempre de novo.
+    return baixar("NOAA CPC – índice ONI (El Niño/La Niña)", config.ONI_URL,
+                  config.RAW / "noaa" / "oni.ascii.txt", forcar=True)
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--forcar", action="store_true", help="baixa de novo mesmo se o arquivo existir")
     a = p.parse_args()
     baixar_atlas(a.forcar)
     baixar_malhas(a.forcar)
+    baixar_focos_inpe(a.forcar)
+    baixar_oni(a.forcar)
 
 
 if __name__ == "__main__":

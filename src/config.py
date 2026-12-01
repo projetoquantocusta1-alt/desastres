@@ -33,3 +33,23 @@ IBGE_MALHA_URL = (
     "?formato=application/vnd.geo+json&intrarregiao=municipio&qualidade=intermediaria"
 )
 IBGE_MUNICIPIOS_URL = "https://servicodados.ibge.gov.br/api/v1/localidades/municipios"
+
+# INPE – BDQueimadas: focos de calor do "satélite de referência" (série comparável entre anos).
+# Índice: https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/Brasil_sat_ref/
+INPE_FOCOS_URL = (
+    "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/"
+    "Brasil_sat_ref/focos_br_ref_{ano}.zip"
+)
+INPE_ANOS = range(2003, 2026)
+
+# Nome das UFs como aparece nos arquivos do INPE
+NOME_UF_INPE = {
+    "ACRE": "AC", "AMAZONAS": "AM", "AMAPÁ": "AP", "PARÁ": "PA", "RONDÔNIA": "RO",
+    "RORAIMA": "RR", "TOCANTINS": "TO", "ALAGOAS": "AL", "BAHIA": "BA", "CEARÁ": "CE",
+    "MARANHÃO": "MA", "PARAÍBA": "PB", "PERNAMBUCO": "PE", "PIAUÍ": "PI",
+    "RIO GRANDE DO NORTE": "RN", "SERGIPE": "SE",
+}
+
+# Índice Oceânico do Niño (ONI), NOAA/CPC: anomalia de temperatura do Pacífico em médias móveis de 3 meses.
+# >= +0,5 por vários trimestres = El Niño; <= -0,5 = La Niña.
+ONI_URL = "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
