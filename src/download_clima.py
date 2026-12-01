@@ -24,13 +24,21 @@ def baixar(var: str, ano: int) -> str:
             with xr.open_dataset(url) as d:
                 lat, lon = config.CPC_RECORTE["lat"], config.CPC_RECORTE["lon"]
                 rec = d[[var]].sel(lat=slice(*lat), lon=slice(*lon)).load()
-            tmp = destino.with_suffix(".part")
-            rec.to_netcdf(tmp, encoding={var: {"zlib": True, "complevel": 4, "dtype": "float32"}})
+            # Os metadados vindos do servidor remoto (OPeNDAP) conflitam ao gravar: guardamos só o essencial
+            rec.attrs = {"fonte": url}
+            for nome in rec.variables:
+                unidade = rec[nome].attrs.get("units")
+                rec[nome].attrs = {"units": unidade} if unidade else {}
+                rec[nome].encoding = {}
+            tmp = destino.with_name(destino.stem + ".tmp.nc")
+            rec.to_netcdf(tmp, engine="netcdf4",
+                          encoding={var: {"zlib": True, "complevel": 4, "dtype": "float32"}})
             tmp.replace(destino)
             _registrar(f"NOAA CPC {var} {ano} (recorte N/NE via OPeNDAP)", url, destino)
             return f"[baixado] {destino.name}"
         except Exception as e:  # servidor limita pedidos (429) ou derruba a conexão: espera e tenta de novo
             erro = e
+            print(f"  tentativa {tentativa + 1} falhou ({var} {ano}): {e}", flush=True)
             time.sleep(30 * 2 ** tentativa)
     return f"[ERRO] {var} {ano}: {erro}"
 
