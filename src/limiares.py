@@ -57,7 +57,11 @@ FOLGA_DIAS = 10  # dias "normais" não podem estar a menos de 10 dias de um even
 def carregar_grade():
     def abrir(var):
         arqs = sorted(CPC.glob(f"{var}.*.nc"))
-        return xr.open_mfdataset(arqs, combine="by_coords")[var].load()
+        partes = []
+        for a in arqs:
+            with xr.open_dataset(a) as d:
+                partes.append(d[var].load())
+        return xr.concat(partes, dim="time").sortby("time")
     p, tx, tn = abrir("precip"), abrir("tmax"), abrir("tmin")
     tx, tn = tx.reindex_like(p), tn.reindex_like(p)
     return p, tx, tn
@@ -296,7 +300,7 @@ def fig_resumo(res: pd.DataFrame):
         s.set_visible(False)
     ax.set_title("Chuva e temperatura separam os dias de desastre dos dias normais do mesmo mês?",
                  loc="left", fontweight="bold")
-    fig.text(0.01, -0.12,
+    fig.text(0.01, -0.40,
              "Nota de separação (AUC): 0,50 = não separa (cara ou coroa) · 0,60 = fraco · 0,70 = razoável · 0,80+ = bom.  "
              "↑ = valor maior no desastre; ↓ = menor.\nVariáveis diárias à esquerda da linha branca; mensais (só para seca) à direita. "
              "Dados: NOAA CPC (grade 0,5°), Atlas Digital de Desastres, INPE.", fontsize=7.5, color=TEXTO2)

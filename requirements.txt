@@ -6,3 +6,6 @@ folium>=0.17
 mapclassify>=2.6
 requests>=2.31
 pyarrow>=15
+xarray>=2024.1
+netCDF4>=1.6
+scikit-learn>=1.4

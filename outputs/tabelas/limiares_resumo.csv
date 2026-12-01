@@ -1,0 +1,56 @@
+tipo,variavel,descricao,n_eventos,n_normais,mediana_evento,mediana_normal,auc,separacao,direcao
+Alagamento,chuva_dia,Chuva no dia (mm),668,583612,7.9,1.8,0.691,0.691,maior no evento
+Alagamento,chuva_3d,Chuva acumulada 3 dias (mm),668,583685,28.4,10.5,0.69,0.69,maior no evento
+Alagamento,chuva_7d,Chuva acumulada 7 dias (mm),668,583685,67.2,31.5,0.699,0.699,maior no evento
+Alagamento,chuva_30d,Chuva acumulada 30 dias (mm),668,583685,212.9,157.0,0.633,0.633,maior no evento
+Alagamento,chuva_90d,Chuva acumulada 90 dias (mm),668,583685,499.1,403.0,0.582,0.582,maior no evento
+Alagamento,dias_sem_chuva,Dias seguidos sem chuva (< 1 mm),668,583685,0.0,0.0,0.383,0.617,menor no evento
+Alagamento,tmax,Temperatura máxima (°C),668,583660,29.6,30.6,0.368,0.632,menor no evento
+Alagamento,tmax_anom,Temp. máxima acima do normal do mês (°C),668,583660,-0.7,0.2,0.352,0.648,menor no evento
+Alagamento,tmin,Temperatura mínima (°C),668,583660,22.8,22.7,0.498,0.502,menor no evento
+Alagamento,amplitude,Amplitude térmica: máx − mín (°C),668,583660,6.8,7.7,0.368,0.632,menor no evento
+Enxurrada,chuva_dia,Chuva no dia (mm),2440,2096674,9.4,1.0,0.746,0.746,maior no evento
+Enxurrada,chuva_3d,Chuva acumulada 3 dias (mm),2440,2097080,34.8,6.6,0.777,0.777,maior no evento
+Enxurrada,chuva_7d,Chuva acumulada 7 dias (mm),2440,2097080,81.3,21.2,0.801,0.801,maior no evento
+Enxurrada,chuva_30d,Chuva acumulada 30 dias (mm),2440,2097080,280.4,113.5,0.792,0.792,maior no evento
+Enxurrada,chuva_90d,Chuva acumulada 90 dias (mm),2440,2097080,527.2,321.6,0.695,0.695,maior no evento
+Enxurrada,dias_sem_chuva,Dias seguidos sem chuva (< 1 mm),2440,2097080,0.0,1.0,0.335,0.665,menor no evento
+Enxurrada,tmax,Temperatura máxima (°C),2440,2097011,28.9,30.5,0.317,0.683,menor no evento
+Enxurrada,tmax_anom,Temp. máxima acima do normal do mês (°C),2440,2097011,-1.4,0.2,0.283,0.717,menor no evento
+Enxurrada,tmin,Temperatura mínima (°C),2440,2097011,22.0,22.0,0.485,0.515,menor no evento
+Enxurrada,amplitude,Amplitude térmica: máx − mín (°C),2440,2097011,6.9,8.2,0.319,0.681,menor no evento
+Chuvas intensas,chuva_dia,Chuva no dia (mm),1802,1444293,9.4,1.6,0.711,0.711,maior no evento
+Chuvas intensas,chuva_3d,Chuva acumulada 3 dias (mm),1802,1444384,32.6,9.4,0.731,0.731,maior no evento
+Chuvas intensas,chuva_7d,Chuva acumulada 7 dias (mm),1802,1444384,67.6,28.7,0.724,0.724,maior no evento
+Chuvas intensas,chuva_30d,Chuva acumulada 30 dias (mm),1802,1444384,231.7,147.0,0.662,0.662,maior no evento
+Chuvas intensas,chuva_90d,Chuva acumulada 90 dias (mm),1802,1444384,495.1,370.8,0.613,0.613,maior no evento
+Chuvas intensas,dias_sem_chuva,Dias seguidos sem chuva (< 1 mm),1802,1444384,0.0,0.0,0.369,0.631,menor no evento
+Chuvas intensas,tmax,Temperatura máxima (°C),1802,1444246,29.2,30.2,0.376,0.624,menor no evento
+Chuvas intensas,tmax_anom,Temp. máxima acima do normal do mês (°C),1802,1444246,-0.7,0.2,0.354,0.646,menor no evento
+Chuvas intensas,tmin,Temperatura mínima (°C),1802,1444246,22.3,22.3,0.528,0.528,maior no evento
+Chuvas intensas,amplitude,Amplitude térmica: máx − mín (°C),1802,1444246,6.5,7.8,0.346,0.654,menor no evento
+Inundação,chuva_dia,Chuva no dia (mm),2696,1897789,5.6,1.7,0.642,0.642,maior no evento
+Inundação,chuva_3d,Chuva acumulada 3 dias (mm),2697,1898064,27.8,10.6,0.699,0.699,maior no evento
+Inundação,chuva_7d,Chuva acumulada 7 dias (mm),2697,1898064,70.0,31.9,0.726,0.726,maior no evento
+Inundação,chuva_30d,Chuva acumulada 30 dias (mm),2697,1898064,288.8,166.7,0.728,0.728,maior no evento
+Inundação,chuva_90d,Chuva acumulada 90 dias (mm),2697,1898064,692.4,490.6,0.671,0.671,maior no evento
+Inundação,dias_sem_chuva,Dias seguidos sem chuva (< 1 mm),2697,1898064,0.0,0.0,0.391,0.609,menor no evento
+Inundação,tmax,Temperatura máxima (°C),2697,1897981,30.3,31.2,0.379,0.621,menor no evento
+Inundação,tmax_anom,Temp. máxima acima do normal do mês (°C),2697,1897981,-0.7,0.2,0.366,0.634,menor no evento
+Inundação,tmin,Temperatura mínima (°C),2697,1897981,22.8,22.7,0.493,0.507,menor no evento
+Inundação,amplitude,Amplitude térmica: máx − mín (°C),2697,1897981,7.5,8.3,0.384,0.616,menor no evento
+Queimada (focos INPE),chuva_dia,Chuva no dia (mm),791805,3831360,0.0,0.1,0.396,0.604,menor no evento
+Queimada (focos INPE),chuva_3d,Chuva acumulada 3 dias (mm),791816,3831844,0.0,2.1,0.399,0.601,menor no evento
+Queimada (focos INPE),chuva_7d,Chuva acumulada 7 dias (mm),791816,3831844,1.3,8.9,0.419,0.581,menor no evento
+Queimada (focos INPE),chuva_30d,Chuva acumulada 30 dias (mm),791816,3831844,18.1,58.4,0.423,0.577,menor no evento
+Queimada (focos INPE),chuva_90d,Chuva acumulada 90 dias (mm),791816,3831844,72.2,205.1,0.397,0.603,menor no evento
+Queimada (focos INPE),dias_sem_chuva,Dias seguidos sem chuva (< 1 mm),791816,3831844,7.0,2.0,0.593,0.593,maior no evento
+Queimada (focos INPE),tmax,Temperatura máxima (°C),791816,3831844,34.2,31.4,0.719,0.719,maior no evento
+Queimada (focos INPE),tmax_anom,Temp. máxima acima do normal do mês (°C),791816,3831844,1.0,0.3,0.637,0.637,maior no evento
+Queimada (focos INPE),tmin,Temperatura mínima (°C),791816,3831844,22.8,22.1,0.597,0.597,maior no evento
+Queimada (focos INPE),amplitude,Amplitude térmica: máx − mín (°C),791816,3831844,11.7,9.2,0.659,0.659,maior no evento
+Seca e estiagem,chuva_1m_pct,Chuva do mês (percentil),22043,215133,42.9,54.3,0.427,0.573,menor no evento
+Seca e estiagem,chuva_3m_pct,Chuva de 3 meses (percentil),22043,215133,37.1,57.1,0.363,0.637,menor no evento
+Seca e estiagem,chuva_6m_pct,Chuva de 6 meses (percentil),22043,215133,35.3,58.8,0.341,0.659,menor no evento
+Seca e estiagem,chuva_12m_pct,Chuva de 12 meses (percentil),22043,215133,38.2,58.8,0.356,0.644,menor no evento
+Seca e estiagem,tmax_3m_anom,Temp. máxima de 3 meses acima do normal (°C),22043,215133,0.4,-0.2,0.7,0.7,maior no evento

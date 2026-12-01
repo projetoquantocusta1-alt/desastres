@@ -1,0 +1,7 @@
+tipo,variavel,descricao,n_eventos,n_normais,mediana_evento,mediana_normal,auc,separacao,direcao
+Alagamento,chuva_7d,Chuva acumulada 7 dias (mm),668,583685,67.2,31.5,0.699,0.699,maior no evento
+Chuvas intensas,chuva_3d,Chuva acumulada 3 dias (mm),1802,1444384,32.6,9.4,0.731,0.731,maior no evento
+Enxurrada,chuva_7d,Chuva acumulada 7 dias (mm),2440,2097080,81.3,21.2,0.801,0.801,maior no evento
+Inundação,chuva_30d,Chuva acumulada 30 dias (mm),2697,1898064,288.8,166.7,0.728,0.728,maior no evento
+Queimada (focos INPE),tmax,Temperatura máxima (°C),791816,3831844,34.2,31.4,0.719,0.719,maior no evento
+Seca e estiagem,tmax_3m_anom,Temp. máxima de 3 meses acima do normal (°C),22043,215133,0.4,-0.2,0.7,0.7,maior no evento

@@ -13,6 +13,7 @@ um sistema de previsão do nível dos rios nas cidades mais afetadas.
 | 1 | Estrutura do projeto e downloads por script | ✅ concluída |
 | 2 | Inventário de eventos: ranking, sazonalidade e mapa | ✅ concluída |
 | 2b | Queimadas: focos de satélite do INPE por município | ✅ concluída |
+| 2c | Teste de limiares: chuva e temperatura nos dias de desastre | ✅ concluída |
 | 3 | Rede hidrográfica (BHO) dos ~20 municípios mais afetados | ⏳ |
 | 4 | Estações da ANA por bacia (período de dados, % de falhas) | ⏳ |
 | 5 | Análise exploratória em bacias piloto (defasagem rio acima → cidade) | ⏳ |
@@ -29,6 +30,8 @@ python -m src.download          # Atlas (~86 MB), malhas IBGE (~5 MB), focos INP
 python -m src.eventos           # limpa e classifica os eventos -> data/processed/
 python -m src.analise_eventos   # tabelas, figuras e mapa -> outputs/
 python -m src.queimadas         # focos de queimada por município -> data/processed/ e outputs/
+python -m src.download_clima    # chuva e temperatura diárias NOAA CPC, recorte N/NE 1991–2025 (~350 MB, ~1 h)
+python -m src.limiares          # teste de limiares de chuva/temperatura -> outputs/
 ```
 
 `data/raw` e `data/processed` não são versionados: os scripts recriam tudo. Cada download
@@ -56,6 +59,7 @@ outputs/          tabelas (csv), figuras (png) e mapas interativos (html)
 | CHIRPS (UCSB) | chuva em grade para preencher lacunas | ✅ servidor acessível |
 | NOAA CPC – [índice ONI](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt) | anos de El Niño e La Niña | ✅ (baixado de novo a cada execução, pois é atualizado todo mês) |
 | [INPE – BDQueimadas](https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/Brasil_sat_ref/), focos anuais do satélite de referência, 2003–2025 | queimadas por município | ✅ CSV compactado por ano, sem cadastro |
+| [NOAA CPC](https://psl.noaa.gov/data/gridded/data.cpc.globalprecip.html) – chuva diária (Unified Gauge-Based) e [temperatura máx./mín. diária](https://psl.noaa.gov/data/gridded/data.cpc.globaltemp.html), grade 0,5°, 1991–2025 | teste de limiares (etapa 2c) | ✅ recorte do N/NE via OPeNDAP, sem cadastro. O servidor limita o número de pedidos (HTTP 429), por isso o download é sequencial e com novas tentativas |
 | INMET – BDMEP | estações meteorológicas | ⚠️ sem resposta (a conexão expira). Alternativa: pluviômetros da ANA (rede mais densa) e CHIRPS |
 | ERA5 (Copernicus) | reanálise climática | exige chave gratuita. Só será usado se necessário |
 
@@ -165,3 +169,59 @@ O Atlas registra poucos incêndios (veja a limitação 5 acima). Por isso, o fog
 
 **Limitações:** nuvens e fumaça escondem focos; fogo rasteiro, rápido ou sob a copa das árvores pode
 não ser detectado; e um mesmo incêndio grande gera muitos focos.
+
+## Etapa 2c: teste de limiares de chuva e temperatura
+
+**Pergunta:** nos dias em que houve desastre, a chuva e a temperatura do município eram diferentes
+das de um dia normal? Se forem, dá para usar uma previsão de chuva e de temperatura como alerta.
+
+**Como foi feito**
+- Cada município recebe a célula de 0,5° (~55 km) da grade da NOAA mais próxima de um ponto dentro dele
+  (distância mediana: 22 km). Para cada dia de 1991 a 2025 calculamos chuva do dia, acumulados de 3, 7, 30 e
+  90 dias, dias seguidos sem chuva, temperatura máxima e mínima, anomalia da máxima e amplitude térmica.
+- **Dia de desastre** = data do evento no Atlas. **Dia normal** = dia do mesmo município sem registro a menos
+  de 10 dias de um evento do mesmo tipo.
+- A comparação é feita **dentro do mesmo mês do ano** (abril com abril, por exemplo). Assim não confundimos
+  "chove muito em abril" com "chove muito antes de um desastre".
+- Para **queimadas**, o dia de desastre é o dia com pelo menos um foco do INPE (2003–2025).
+- Para **seca**, que é lenta, a comparação é mensal: percentil da chuva de 1, 3, 6 e 12 meses e anomalia
+  da temperatura máxima de 3 meses, no mês do decreto contra meses sem decreto (a menos de 6 meses).
+- **Nota de separação (AUC):** a chance de um dia de desastre sorteado ter um valor mais extremo que um
+  dia normal sorteado. 0,50 = não separa; 0,70 = razoável; 0,80 = bom.
+
+**Resultados (melhor variável de cada tipo)**
+
+| Tipo | Melhor variável | Nota | Mediana no desastre | Mediana em dia normal | Limiar que pega metade dos eventos | Dias normais acima desse limiar | Vezes mais provável |
+|---|---|---|---|---|---|---|---|
+| Enxurrada | chuva de 7 dias | **0,80** | 81 mm | 21 mm | 81 mm | 9% | 5,4× |
+| Inundação | chuva de 30 dias | 0,73 | 289 mm | 167 mm | 289 mm | 19% | 2,7× |
+| Chuvas intensas | chuva de 3 dias | 0,73 | 33 mm | 9 mm | 33 mm | 18% | 2,9× |
+| Queimada | temperatura máxima | 0,72 | 34,2 °C | 31,4 °C | 34,2 °C | 16% | 3,2× |
+| Alagamento | chuva de 7 dias | 0,70 | 67 mm | 32 mm | 67 mm | 22% | 2,3× |
+| Seca e estiagem | temp. máx. de 3 meses acima do normal | 0,70 | +0,4 °C | −0,2 °C | +0,4 °C | 23% | 2,1× |
+
+**Leitura**
+- Há sinal em todos os tipos, mas **nenhuma variável sozinha basta**: o melhor caso (enxurrada) é "bom";
+  os demais são "razoáveis". Combinar variáveis num modelo (etapa 6) deve melhorar.
+- **Cada tipo tem a sua escala de tempo:** enxurrada e alagamento respondem à chuva da semana;
+  inundação (rio) responde ao acumulado do mês, porque o rio demora a encher.
+- **Temperatura mínima não ajuda** em nada (nota ~0,50).
+- **Para seca, o calor fora do normal separou melhor que a própria falta de chuva.** Provável motivo:
+  o decreto sai meses depois do início da estiagem, quando a chuva às vezes já voltou, e o calor aumenta a evaporação.
+- **Para queimadas, a temperatura máxima do dia foi melhor que a chuva.**
+
+**Limitações deste teste**
+- A grade de 0,5° suaviza a chuva: uma tempestade num bairro pode não aparecer na célula.
+- A data do Atlas é a do decreto ou do início informado, e pode estar alguns dias fora do dia real.
+- Os dias "normais" não são garantidamente sem desastre: muitos eventos nunca viram registro no Atlas.
+- É um teste com o tempo **observado**. Para alertar com antecedência será preciso usar **previsões**
+  de chuva e temperatura, que erram mais, e validar com previsões arquivadas.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `outputs/tabelas/limiares_resumo.csv` | nota de separação de cada variável × tipo |
+| `outputs/tabelas/limiares_melhor_variavel.csv` | a melhor variável de cada tipo |
+| `outputs/tabelas/limiares_alerta.csv` | limiares que capturam 90/75/50/25% dos eventos e quantos dias normais passam deles |
+| `outputs/tabelas/limiares_celula_municipio.csv` | célula da grade usada para cada município |
+| `outputs/figuras/limiares_resumo.png` | mapa de calor das notas |
+| `outputs/figuras/limiares_distribuicoes.png` | curvas de dia de desastre × dia normal |
