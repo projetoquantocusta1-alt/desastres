@@ -53,3 +53,14 @@ NOME_UF_INPE = {
 # Índice Oceânico do Niño (ONI), NOAA/CPC: anomalia de temperatura do Pacífico em médias móveis de 3 meses.
 # >= +0,5 por vários trimestres = El Niño; <= -0,5 = La Niña.
 ONI_URL = "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+
+# NOAA CPC: chuva diária (CPC Unified Gauge-Based) e temperatura máx/mín diária (CPC Global Temperature),
+# grade de 0,5° (~55 km), 1979–hoje. Baixamos só o recorte do N/NE via OPeNDAP.
+CPC_OPENDAP = {
+    "precip": "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_precip/precip.{ano}.nc",
+    "tmax": "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.{ano}.nc",
+    "tmin": "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmin.{ano}.nc",
+}
+CPC_ANOS = range(1991, 2026)
+# Recorte N/NE em graus: latitude 6N a 19S; longitude 74W a 34W (a grade usa 0–360: 286 a 326)
+CPC_RECORTE = {"lat": (6, -19), "lon": (286, 326)}

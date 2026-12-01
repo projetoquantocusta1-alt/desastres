@@ -28,6 +28,7 @@ from src.analise_eventos import (GRADE, MESES, TEXTO, TEXTO2, TIPOS_FOGO, VIOLET
 from src.eventos import SAIDA as EVENTOS
 
 SAIDA = config.PROCESSED / "focos_mun_mes.parquet"
+SAIDA_DIA = config.PROCESSED / "focos_mun_dia.parquet"  # município × dia (usado no teste de limiares)
 CORES_REG = {"Norte": "#257de0", "Nordeste": "#f47230"}
 
 
@@ -45,7 +46,7 @@ def ler_ano(ano: int) -> pd.DataFrame:
 
 def processar() -> pd.DataFrame:
     mun = carregar_malha()
-    partes = []
+    partes, dias = [], []
     for ano in config.INPE_ANOS:
         df = ler_ano(ano)
         pts = gpd.GeoDataFrame(df, geometry=gpd.points_from_xy(df["lon"], df["lat"]), crs=mun.crs)
@@ -56,11 +57,14 @@ def processar() -> pd.DataFrame:
         g = (j.assign(ano=j["data_pas"].dt.year, mes=j["data_pas"].dt.month)
              .groupby(["cod_ibge", "ano", "mes"]).size().rename("focos").reset_index())
         partes.append(g)
+        dias.append(j.assign(data=j["data_pas"].dt.normalize()).groupby(["cod_ibge", "data"]).size()
+                    .rename("focos").astype("int32").reset_index())
         print(f"  {ano}: {len(df):>7,} focos no N/NE ({sem} fora dos polígonos municipais, ex.: no mar/borda)")
     out = pd.concat(partes, ignore_index=True)
     out = out.merge(mun[["cod_ibge", "municipio", "uf"]], on="cod_ibge", how="left")
     out["regiao"] = np.where(out["uf"].isin(config.UFS_NORTE), "Norte", "Nordeste")
     out.to_parquet(SAIDA, index=False)
+    pd.concat(dias, ignore_index=True).to_parquet(SAIDA_DIA, index=False)
     return out
 
 
